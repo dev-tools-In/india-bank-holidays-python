@@ -1,0 +1,1191 @@
+{
+ "regions": [
+  "Agartala",
+  "Ahmedabad",
+  "Aizawl",
+  "Belapur",
+  "Bengaluru",
+  "Bhopal",
+  "Bhubaneswar",
+  "Chandigarh",
+  "Chennai",
+  "Dehradun",
+  "Gangtok",
+  "Guwahati",
+  "Hyderabad",
+  "Imphal",
+  "Itanagar",
+  "Jaipur",
+  "Jammu",
+  "Kanpur",
+  "Kochi",
+  "Kohima",
+  "Kolkata",
+  "Lucknow",
+  "Mumbai",
+  "Nagpur",
+  "New Delhi",
+  "Panaji",
+  "Patna",
+  "Raipur",
+  "Ranchi",
+  "Shillong",
+  "Shimla",
+  "Srinagar",
+  "Thiruvananthapuram",
+  "Vijayawada"
+ ],
+ "holidays": {
+  "2021-01-01": {
+   "name": "New Year's Day",
+   "ni": [
+    "Aizawl",
+    "Chennai",
+    "Gangtok",
+    "Imphal",
+    "Shillong"
+   ]
+  },
+  "2021-01-02": {
+   "name": "New Year’s Celebration",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2021-01-12": {
+   "name": "Birthday of Swami Vivekananda",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2021-01-14": {
+   "name": "Uttarayaana Punyakaala Makar Sankranti Festival/Pongal/Maghe Sankranti//Magh Bihu and Tusu Puja",
+   "ni": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Chennai",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad"
+   ]
+  },
+  "2021-01-15": {
+   "name": "Thiruvalluvar Day",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2021-01-16": {
+   "name": "Uzhavar Thirunal",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2021-01-20": {
+   "name": "Guru Govind Singh Ji Birthday",
+   "ni": [
+    "Chandigarh"
+   ]
+  },
+  "2021-01-23": {
+   "name": "Birthday of Netaji Subhas Chandra Bose",
+   "ni": [
+    "Agartala",
+    "Kolkata"
+   ]
+  },
+  "2021-01-25": {
+   "name": "Imoinu Iratpa",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2021-01-26": {
+   "name": "Republic Day/Gaan-Ngai",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-01-28": {
+   "name": "Thaipoosam Festival",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2021-02-12": {
+   "name": "Losar/Sonam Lochhar",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2021-02-15": {
+   "name": "Lui-Ngai-Ni",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2021-02-16": {
+   "name": "Saraswati Puja (Shree Panchami)/Basanta Panchami",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Kolkata"
+   ]
+  },
+  "2021-02-19": {
+   "name": "Chhatrapati Shivaji Maharaj Jayanti",
+   "ni": [
+    "Belapur",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2021-02-20": {
+   "name": "State Day",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2021-02-26": {
+   "name": "Birthday of Md. Hazarat Ali",
+   "ni": [
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2021-03-05": {
+   "name": "Chapchar Kut",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2021-03-11": {
+   "name": "Mahashivratri (Maha Vad-13)",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-03-22": {
+   "name": "Bihar Divas",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2021-03-29": {
+   "name": "Holi (Second Day) - Dhuleti/Yaosang 2nd Day",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla"
+   ]
+  },
+  "2021-03-30": {
+   "name": "Holi",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2021-04-01": {
+   "name": "To enable Banks to close their yearly accounts",
+   "close": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-04-02": {
+   "name": "Good Friday",
+   "ni": [
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-04-05": {
+   "name": "Babu Jagjivan Ram’s Birthday",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2021-04-06": {
+   "name": "General Elections to the State Legislative Assembly 2021",
+   "ni": [
+    "Chennai",
+    "Guwahati",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-04-13": {
+   "name": "Gudhi Padwa/Telugu New Year's Day/Ugadi Festival/Sajibu Nongmapanba (Cheiraoba)/1st Navratra/Baisakhi",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Srinagar"
+   ]
+  },
+  "2021-04-14": {
+   "name": "Dr. Babasaheb Ambedkar Jayanti/Tamil New Year's Day/Vishu/Biju Festival/Cheiraoba/Bohag Bihu",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-04-15": {
+   "name": "Himachal Day/Bengali New Year’s Day/Bohag Bihu/Sarhul/Village Panchayat and District Panchayat election",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Kanpur",
+    "Kolkata",
+    "Ranchi",
+    "Shimla"
+   ]
+  },
+  "2021-04-16": {
+   "name": "Bohag Bihu",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2021-04-19": {
+   "name": "Village Panchayat and District Panchayat election",
+   "ni": [
+    "Lucknow"
+   ]
+  },
+  "2021-04-21": {
+   "name": "Shree Ram Navmi (Chaite Dashain)/Garia Puja",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Patna",
+    "Ranchi",
+    "Shimla"
+   ]
+  },
+  "2021-05-01": {
+   "name": "Maharashtra Din/May Day (Labour Day)",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Kochi",
+    "Kolkata",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Patna",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-05-07": {
+   "name": "Jumat-ul-Vida",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2021-05-10": {
+   "name": "Shab-i-Qadr",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2021-05-13": {
+   "name": "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)",
+   "ni": [
+    "Belapur",
+    "Jammu",
+    "Kochi",
+    "Mumbai",
+    "Nagpur",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-05-14": {
+   "name": "Bhagvan Shree Parshuram Jayanti/Ramjan-Eid (Eid-UI-Fitra)/Basava Jayanti/Akshaya Tritiya",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla"
+   ]
+  },
+  "2021-05-26": {
+   "name": "Buddha Pournima",
+   "ni": [
+    "Agartala",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Dehradun",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2021-06-14": {
+   "name": "Martyrdom day of Sri Guru Arjun Dev Ji",
+   "ni": [
+    "Chandigarh"
+   ]
+  },
+  "2021-06-15": {
+   "name": "Y.M.A. Day/Raja Sankranti",
+   "ni": [
+    "Aizawl",
+    "Bhubaneswar"
+   ]
+  },
+  "2021-06-17": {
+   "name": "Extension of lockdown due COVID-19 pandemic",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-06-19": {
+   "name": "Extension of lockdown due COVID-19 pandemic",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-06-22": {
+   "name": "Extension of lockdown due COVID-19 pandemic",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-06-24": {
+   "name": "Sant Kabir Jayanti",
+   "ni": [
+    "Chandigarh"
+   ]
+  },
+  "2021-06-25": {
+   "name": "Guru Hargobind Ji's Birthday",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2021-06-30": {
+   "name": "Remna Ni",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2021-07-12": {
+   "name": "Kang (Rathajatra)/Ratha Yatra",
+   "ni": [
+    "Bhubaneswar",
+    "Imphal"
+   ]
+  },
+  "2021-07-13": {
+   "name": "Bhanu Jayanti",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2021-07-14": {
+   "name": "Drukpa Tshechi",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2021-07-16": {
+   "name": "Harela",
+   "ni": [
+    "Dehradun"
+   ]
+  },
+  "2021-07-17": {
+   "name": "U Tirot Sing Day/Kharchi Puja",
+   "ni": [
+    "Agartala",
+    "Shillong"
+   ]
+  },
+  "2021-07-19": {
+   "name": "Guru Rimpoche’s Thungkar Tshechu",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2021-07-21": {
+   "name": "Bakri Id (Id-Ul-Zuha) (Eid-Ul-Azha)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-07-22": {
+   "name": "Eid-Ul-Azha",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2021-07-31": {
+   "name": "Ker Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2021-08-13": {
+   "name": "Patriot’s Day",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2021-08-16": {
+   "name": "Parse New Year (Shahenshahi)",
+   "ni": [
+    "Belapur",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2021-08-19": {
+   "name": "Muharram (Ashoora)",
+   "ni": [
+    "Agartala",
+    "Belapur",
+    "Jammu",
+    "Kolkata",
+    "Mumbai",
+    "Nagpur",
+    "Patna",
+    "Raipur",
+    "Srinagar"
+   ]
+  },
+  "2021-08-20": {
+   "name": "Muharram/First Onam",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Hyderabad",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "New Delhi",
+    "Ranchi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-08-21": {
+   "name": "Thiruvonam",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-08-23": {
+   "name": "Sree Narayana Guru Jayanthi/Demise of Shri Kalyan Singh, Former Chief Minister and Former Governor, Rajasthan & Himachal Pradesh",
+   "ni": [
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-08-30": {
+   "name": "Janmashtami (Shravan Vad-8)/Krishna Jayanthi",
+   "ni": [
+    "Ahmedabad",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Lucknow",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2021-08-31": {
+   "name": "Sri Krishna Ashtami",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2021-09-08": {
+   "name": "Tithi of Srimanta Sankardeva",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2021-09-09": {
+   "name": "Teej (Haritalika)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2021-09-10": {
+   "name": "Ganesh Chaturthi/Samvatsari (Chaturthi Paksha)/Vinayakar Chathurthi/Varasiddhi Vinayaka Vrata",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Hyderabad",
+    "Mumbai",
+    "Nagpur",
+    "Panaji"
+   ]
+  },
+  "2021-09-11": {
+   "name": "Ganesh Chaturthi (2nd day)",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2021-09-17": {
+   "name": "Karma Puja",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2021-09-20": {
+   "name": "Indrajatra",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2021-09-21": {
+   "name": "Sree Narayana Guru Samadhi Day",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-10-01": {
+   "name": "Half Yearly Closing of Bank Accounts",
+   "close": [
+    "Gangtok"
+   ]
+  },
+  "2021-10-02": {
+   "name": "Mahatma Gandhi Jayanti",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-10-06": {
+   "name": "Mahalaya Amavasye",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Kolkata"
+   ]
+  },
+  "2021-10-07": {
+   "name": "Mera Chaoren Houba of Lainingthou Sanamahi",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2021-10-12": {
+   "name": "Durga Puja (Maha Saptami)",
+   "ni": [
+    "Agartala",
+    "Kolkata"
+   ]
+  },
+  "2021-10-13": {
+   "name": "Durga Puja (Maha Ashtami)",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Gangtok",
+    "Guwahati",
+    "Imphal",
+    "Kolkata",
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2021-10-14": {
+   "name": "Durga Puja/Dussehra (Maha Navami)/Ayutha Pooja",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Chennai",
+    "Gangtok",
+    "Guwahati",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-10-15": {
+   "name": "Durga Puja/Dasara/Dusshera (Vijaya Dashmi)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-10-16": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2021-10-18": {
+   "name": "Kati Bihu",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2021-10-19": {
+   "name": "Id-E-Milad/Eid-e-Miladunnabi/Milad-i-Sherif (Prophet Mohammad's Birthday)/Baravafat",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Dehradun",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-10-20": {
+   "name": "Maharishi Valmiki’s Birthday/Lakshmi Puja",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Chandigarh",
+    "Kolkata",
+    "Shimla"
+   ]
+  },
+  "2021-10-22": {
+   "name": "Friday following Eid-i-Milad-ul-Nabi",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2021-10-26": {
+   "name": "Accession Day",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2021-11-01": {
+   "name": "Kannada Rajyostsava/Kut",
+   "ni": [
+    "Bengaluru",
+    "Imphal"
+   ]
+  },
+  "2021-11-03": {
+   "name": "Naraka Chaturdashi",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2021-11-04": {
+   "name": "Diwali Amavasaya (Laxmi Pujan)/Deepavali/Kali Puja",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-11-05": {
+   "name": "Diwali (Bali Pratipada)/Vikram Samvant New Year Day/Govardhan Pooja",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Dehradun",
+    "Gangtok",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2021-11-06": {
+   "name": "Bhai Duj/Chitragupt Jayanti/Laxmi Puja/Deepawali/Ningol Chakkouba",
+   "ni": [
+    "Gangtok",
+    "Imphal",
+    "Kanpur",
+    "Lucknow",
+    "Shimla"
+   ]
+  },
+  "2021-11-10": {
+   "name": "Chhath Puja/Surya Pashti Dala Chhath (Sayan ardhya)/Chhath Parv",
+   "ni": [
+    "Lucknow",
+    "Patna",
+    "Raipur",
+    "Ranchi"
+   ]
+  },
+  "2021-11-11": {
+   "name": "Chhath Puja/Morning Ardhya of Chath",
+   "ni": [
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2021-11-12": {
+   "name": "Wangala Festival",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2021-11-19": {
+   "name": "Guru Nanak Jayanti/Karthika Purnima",
+   "ni": [
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2021-11-22": {
+   "name": "Kanakadasa Jayanthi",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2021-11-23": {
+   "name": "Seng Kutsnem",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2021-11-25": {
+   "name": "Election to Municipalities in Tripura – Agartala Municipal Corporation",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2021-12-03": {
+   "name": "Feast of St. Francis Xavier",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2021-12-18": {
+   "name": "Death Anniversary of U SoSo Tham",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2021-12-24": {
+   "name": "Christmas Festival (Christmas Eve)/General Election to the Municipal Corporation",
+   "ni": [
+    "Aizawl",
+    "Chandigarh",
+    "Shillong"
+   ]
+  },
+  "2021-12-25": {
+   "name": "Christmas",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2021-12-27": {
+   "name": "Christmas Celebration",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2021-12-30": {
+   "name": "U Kiang Nangbah",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2021-12-31": {
+   "name": "New Year’s Eve",
+   "ni": [
+    "Aizawl"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1137 @@
+{
+ "regions": [
+  "Agartala",
+  "Ahmedabad",
+  "Aizawl",
+  "Belapur",
+  "Bengaluru",
+  "Bhopal",
+  "Bhubaneswar",
+  "Chandigarh",
+  "Chennai",
+  "Dehradun",
+  "Gangtok",
+  "Guwahati",
+  "Hyderabad",
+  "Imphal",
+  "Itanagar",
+  "Jaipur",
+  "Jammu",
+  "Kanpur",
+  "Kochi",
+  "Kohima",
+  "Kolkata",
+  "Lucknow",
+  "Mumbai",
+  "Nagpur",
+  "New Delhi",
+  "Panaji",
+  "Patna",
+  "Raipur",
+  "Ranchi",
+  "Shillong",
+  "Shimla",
+  "Srinagar",
+  "Thiruvananthapuram",
+  "Vijayawada"
+ ],
+ "holidays": {
+  "2020-01-01": {
+   "name": "New Year’s Day",
+   "ni": [
+    "Aizawl",
+    "Chennai",
+    "Gangtok",
+    "Imphal",
+    "Shillong"
+   ]
+  },
+  "2020-01-02": {
+   "name": "Year Celebration/Guru Govind Singh Ji Birthday",
+   "ni": [
+    "Aizawl",
+    "Chandigarh"
+   ]
+  },
+  "2020-01-07": {
+   "name": "Imoinu Iratpa",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2020-01-08": {
+   "name": "Gaan-Ngai",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2020-01-14": {
+   "name": "Makar Sankranti",
+   "ni": [
+    "Ahmedabad"
+   ]
+  },
+  "2020-01-15": {
+   "name": "Uttarayaana Punyakaala Makara Sankranti Festival/Pongal/Magh Bihu and Tusu Puja",
+   "ni": [
+    "Bengaluru",
+    "Chennai",
+    "Guwahati",
+    "Hyderabad"
+   ]
+  },
+  "2020-01-16": {
+   "name": "Thiruvalluvar Day",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2020-01-17": {
+   "name": "Uzhavar Thirunal",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2020-01-23": {
+   "name": "Birthday of Netaji Subhas Chandra Bose",
+   "ni": [
+    "Agartala",
+    "Kolkata"
+   ]
+  },
+  "2020-01-30": {
+   "name": "Saraswati Puja/Basanta Panchami",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Kolkata"
+   ]
+  },
+  "2020-02-15": {
+   "name": "Lui-Ngai-Ni",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2020-02-19": {
+   "name": "Chhatrapati Shivaji Maharaj Jayanti",
+   "ni": [
+    "Belapur",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2020-02-20": {
+   "name": "State Day",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2020-02-21": {
+   "name": "Mahashivratri",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-02-24": {
+   "name": "Losar",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-03-06": {
+   "name": "Chapchar Kut",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2020-03-09": {
+   "name": "Holika/Doljatra/Holi/Birthday of Md. Hazarat Ali/Attukal Pongala",
+   "ni": [
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Ranchi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-03-10": {
+   "name": "Holi (Second Day)/Dol Jatra/Dhuleti/Yaosang 2nd Day",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Imphal",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla"
+   ]
+  },
+  "2020-03-11": {
+   "name": "Holi",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2020-03-25": {
+   "name": "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Srinagar"
+   ]
+  },
+  "2020-03-27": {
+   "name": "Sarhul",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2020-04-01": {
+   "name": "Annual closing of banks",
+   "close": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-04-02": {
+   "name": "Ram Navami",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Patna",
+    "Ranchi",
+    "Shimla"
+   ]
+  },
+  "2020-04-06": {
+   "name": "Mahavir Jayanti",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chandigarh",
+    "Chennai",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi"
+   ]
+  },
+  "2020-04-10": {
+   "name": "Good Friday",
+   "ni": [
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-04-13": {
+   "name": "Biju Festival/Bohag Bihu/Cheiraoba/Baisakhi",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Imphal",
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2020-04-14": {
+   "name": "Dr. Babasaheb Ambedkar Jayanti/Bengali New Year’s Day/Tamil New Year's Day/Bohag Bihu/Vishu",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-04-15": {
+   "name": "Bohag Bihu/Himachal Day",
+   "ni": [
+    "Guwahati",
+    "Shimla"
+   ]
+  },
+  "2020-04-20": {
+   "name": "Garia Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2020-04-25": {
+   "name": "Bhagvan Shree Parshuram Jayanti",
+   "ni": [
+    "Ahmedabad"
+   ]
+  },
+  "2020-05-01": {
+   "name": "Maharashtra Din/May Day (Labour Day)",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Kochi",
+    "Kolkata",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Patna",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-05-07": {
+   "name": "Buddha Pournima",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Dehradun",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2020-05-08": {
+   "name": "Birthday of Rabindranath Tagore",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2020-05-21": {
+   "name": "Shab-I-Qadr",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2020-05-22": {
+   "name": "Jumat-ul-Vida",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2020-05-25": {
+   "name": "Ramzan Id (Id-Ul-Fitr) (Shawal-1)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2020-06-05": {
+   "name": "Saga Dawa",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-06-15": {
+   "name": "Y.M.A. Day/Raja Sankranti",
+   "ni": [
+    "Aizawl",
+    "Bhubaneswar"
+   ]
+  },
+  "2020-06-18": {
+   "name": "Guru Hargobind Ji's Birthday",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2020-06-23": {
+   "name": "Ratha Yatra",
+   "ni": [
+    "Bhubaneswar"
+   ]
+  },
+  "2020-06-30": {
+   "name": "Remna Ni",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2020-07-08": {
+   "name": "Beh Dienkhlam",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-07-13": {
+   "name": "Bhanu Jayanti",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-07-14": {
+   "name": "Ker Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2020-07-16": {
+   "name": "Harela",
+   "ni": [
+    "Dehradun"
+   ]
+  },
+  "2020-07-17": {
+   "name": "U Tirot Sing Day",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-07-18": {
+   "name": "COVID-19 containment measure",
+   "ni": [
+    "Bengaluru",
+    "Dehradun",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-07-24": {
+   "name": "Drukpa Tshechi",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-07-27": {
+   "name": "COVID-19 containment measure",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-07-28": {
+   "name": "COVID-19 containment measure",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-07-29": {
+   "name": "COVID-19 containment measure",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-07-31": {
+   "name": "Bakrid",
+   "ni": [
+    "Jammu",
+    "Kochi",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-08-01": {
+   "name": "Bakri ID (Id-Ul-Zuha)/COVID-19 containment measure",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-08-03": {
+   "name": "Raksha Bandhan",
+   "ni": [
+    "Ahmedabad",
+    "Dehradun",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2020-08-11": {
+   "name": "Sri Krishna Janmastami",
+   "ni": [
+    "Bhubaneswar",
+    "Chennai",
+    "Hyderabad",
+    "Patna"
+   ]
+  },
+  "2020-08-12": {
+   "name": "Janmashtami",
+   "ni": [
+    "Ahmedabad",
+    "Bhopal",
+    "Chandigarh",
+    "Dehradun",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Lucknow",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2020-08-13": {
+   "name": "Patriot’s Day",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2020-08-15": {
+   "name": "Independence Day/COVID-19 containment measure",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-08-20": {
+   "name": "Tithi of Srimanta Sankardeva",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2020-08-21": {
+   "name": "Teej (Haritalika)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-08-22": {
+   "name": "Ganesh Chaturthi/Samvatsari (Chaturthi Paksha)/Vinayakar Chathurthi",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Chennai",
+    "Hyderabad",
+    "Mumbai",
+    "Nagpur",
+    "Panaji"
+   ]
+  },
+  "2020-08-29": {
+   "name": "Karma Puja/Ashoora/COVID-19 containment measure",
+   "ni": [
+    "Jammu",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-08-31": {
+   "name": "Indrajatra/Thiruvonam",
+   "ni": [
+    "Gangtok",
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-09-02": {
+   "name": "Pang-Lhabsol/Sree Narayana Guru Jayanthi",
+   "ni": [
+    "Gangtok",
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-09-17": {
+   "name": "Mahalaya Amavasye",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Kolkata"
+   ]
+  },
+  "2020-09-21": {
+   "name": "Sree Narayana Guru Samadhi Day",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-10-02": {
+   "name": "Mahatma Gandhi Jayanti",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-10-14": {
+   "name": "Due to unprecedented incessant rains for the last 12 hours and imminent forecast of heavy rains in Telangana State",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2020-10-15": {
+   "name": "Due to unprecedented incessant rains for the last 12 hours and imminent forecast of heavy rains in Telangana State",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2020-10-17": {
+   "name": "Kati Bihu/Mera Chaoren Houba of Lainingthou Sanamahi",
+   "ni": [
+    "Guwahati",
+    "Imphal"
+   ]
+  },
+  "2020-10-23": {
+   "name": "Durga Puja/Dussehra (Maha Saptami)",
+   "ni": [
+    "Agartala",
+    "Kolkata"
+   ]
+  },
+  "2020-10-24": {
+   "name": "Durga Puja/Dussehra (Mahanavami)/(Maha asthmi)",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Shillong",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-10-26": {
+   "name": "Durga Puja (Vijayadashami)/Acession Day/Dussehra (Maha Saptami)",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chennai",
+    "Gangtok",
+    "Guwahati",
+    "Jammu",
+    "Kochi",
+    "Kolkata",
+    "Patna",
+    "Ranchi",
+    "Shillong",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-10-27": {
+   "name": "Durga Puja",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-10-28": {
+   "name": "Durga Puja",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-10-29": {
+   "name": "Durga Puja/Milad-i-Sherif (Birthday of Prophet Muhammed)",
+   "ni": [
+    "Gangtok",
+    "Jammu",
+    "Kochi",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-10-30": {
+   "name": "Id-E-Milad (Milad-un-Nabi)/Friday following Eid-i-Milad-ul-Nabi/Baravafat/Lakshmi Puja",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Dehradun",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Srinagar"
+   ]
+  },
+  "2020-10-31": {
+   "name": "Sardar Vallabhbhai Patel’s Birthday/Maharishi Valmiki Jayanthi/Kumar Purnima",
+   "ni": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Shimla"
+   ]
+  },
+  "2020-11-13": {
+   "name": "Wangala Festival",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-11-14": {
+   "name": "Diwali Amavasaya (Laxmi Pujan)/Kali Puja",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-11-16": {
+   "name": "Diwali (Balipratipada)/Laxmi Puja/Bhaidooj/Chitragupt Jayanti/Vikram Samvat New Year Day",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Gangtok",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2020-11-17": {
+   "name": "Laxmi Puja/Deepawali/Ningol Chakkouba",
+   "ni": [
+    "Gangtok",
+    "Imphal"
+   ]
+  },
+  "2020-11-18": {
+   "name": "Laxmi Puja/Deepawali",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-11-20": {
+   "name": "Chhath Puja",
+   "ni": [
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2020-11-21": {
+   "name": "Chhath Puja",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2020-11-23": {
+   "name": "Seng Kutsnem",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-11-30": {
+   "name": "Guru Nanak Jayanti/Kartika Purnima/Rahasa Purnima",
+   "ni": [
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2020-12-01": {
+   "name": "Ordinary Elections to Greater Hyderabad Municipal Corporation",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2020-12-03": {
+   "name": "Kanakadasa Jayanthi/Feast of St. Francis Xavier",
+   "ni": [
+    "Bengaluru",
+    "Panaji"
+   ]
+  },
+  "2020-12-10": {
+   "name": "General election to Local Government Institutions 2020",
+   "ni": [
+    "Kochi"
+   ]
+  },
+  "2020-12-12": {
+   "name": "Pa-Togan Nengminza Sangma",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-12-17": {
+   "name": "Losoong/Namsoong",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2020-12-18": {
+   "name": "Death Anniversary of U SoSo Tham/Losoong/Namsoong",
+   "ni": [
+    "Gangtok",
+    "Shillong"
+   ]
+  },
+  "2020-12-19": {
+   "name": "Goa Liberation Day",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2020-12-24": {
+   "name": "Christmas Festival",
+   "ni": [
+    "Aizawl",
+    "Shillong"
+   ]
+  },
+  "2020-12-25": {
+   "name": "Christmas",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2020-12-26": {
+   "name": "Christmas Festival",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-12-30": {
+   "name": "U Kiang Nangbah",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2020-12-31": {
+   "name": "Year’s Eve",
+   "ni": [
+    "Aizawl"
+   ]
+  }
+ }
+}

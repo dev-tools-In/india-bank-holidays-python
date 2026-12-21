@@ -1,0 +1,1341 @@
+{
+ "regions": [
+  "Agartala",
+  "Ahmedabad",
+  "Aizawl",
+  "Belapur",
+  "Bengaluru",
+  "Bhopal",
+  "Bhubaneswar",
+  "Chandigarh",
+  "Chennai",
+  "Dehradun",
+  "Gangtok",
+  "Guwahati",
+  "Hyderabad",
+  "Imphal",
+  "Itanagar",
+  "Jaipur",
+  "Jammu",
+  "Kanpur",
+  "Kochi",
+  "Kohima",
+  "Kolkata",
+  "Lucknow",
+  "Mumbai",
+  "Nagpur",
+  "New Delhi",
+  "Panaji",
+  "Patna",
+  "Raipur",
+  "Ranchi",
+  "Shillong",
+  "Shimla",
+  "Srinagar",
+  "Thiruvananthapuram",
+  "Vijayawada"
+ ],
+ "holidays": {
+  "2024-01-01": {
+   "name": "New Year’s Day",
+   "ni": [
+    "Aizawl",
+    "Chennai",
+    "Gangtok",
+    "Imphal",
+    "Itanagar",
+    "Kohima",
+    "Kolkata",
+    "Shillong"
+   ]
+  },
+  "2024-01-02": {
+   "name": "New Year Celebration",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2024-01-11": {
+   "name": "Missionary Day",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2024-01-12": {
+   "name": "Birth Day of Swami Vivekananda",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2024-01-15": {
+   "name": "Uttarayana Punyakala/Makara Sankranti Festival/Maghe Sankranti/Pongal/Magh Bihu",
+   "ni": [
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Vijayawada"
+   ]
+  },
+  "2024-01-16": {
+   "name": "Thiruvalluvar Day",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2024-01-17": {
+   "name": "Uzhavar Thirunal/Sri Guru Gobind Singh Ji Birthday",
+   "ni": [
+    "Chandigarh",
+    "Chennai"
+   ]
+  },
+  "2024-01-22": {
+   "name": "Consecration ceremony of Lord Shri Ram in the temple built in Shri Ram Janmabhoomi complex/Imoinu Iratpa",
+   "ni": [
+    "Imphal",
+    "Kanpur",
+    "Lucknow",
+    "Panaji",
+    "Shimla"
+   ]
+  },
+  "2024-01-23": {
+   "name": "Gaan-Ngai/Birthday of Netaji Subhas Chandra Bose",
+   "ni": [
+    "Agartala",
+    "Imphal",
+    "Kolkata"
+   ]
+  },
+  "2024-01-25": {
+   "name": "Thai Poosam/Birthday of Md. Hazarat Ali",
+   "ni": [
+    "Chennai",
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2024-01-26": {
+   "name": "Republic Day",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-02-10": {
+   "name": "Losar",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2024-02-14": {
+   "name": "Basanta Panchami/Saraswati Puja (Shree Panchami)",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Kolkata"
+   ]
+  },
+  "2024-02-15": {
+   "name": "Lui-Ngai-Ni",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2024-02-19": {
+   "name": "Chhatrapati Shivaji Maharaj Jayanti",
+   "ni": [
+    "Belapur",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2024-02-20": {
+   "name": "State Day/Statehood Day",
+   "ni": [
+    "Aizawl",
+    "Itanagar"
+   ]
+  },
+  "2024-02-26": {
+   "name": "Nyokum",
+   "ni": [
+    "Itanagar"
+   ]
+  },
+  "2024-03-01": {
+   "name": "Chapchar Kut",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2024-03-08": {
+   "name": "Mahashivratri (Maha vad-13)/Sivarathri",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-03-22": {
+   "name": "Bihar Divas",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2024-03-25": {
+   "name": "Holi (Second Day) - Dhuleti/Dol Jatra/Dhulandi",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Vijayawada"
+   ]
+  },
+  "2024-03-26": {
+   "name": "Yaosang 2nd Day/Holi",
+   "ni": [
+    "Bhubaneswar",
+    "Imphal",
+    "Patna"
+   ]
+  },
+  "2024-03-27": {
+   "name": "Holi",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2024-03-29": {
+   "name": "Good Friday",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-04-01": {
+   "name": "To enable to Banks to close their yearly accounts",
+   "close": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-04-05": {
+   "name": "Babu Jagjivan Ram’s Birthday/Jumat-ul-Vida",
+   "ni": [
+    "Hyderabad",
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2024-04-09": {
+   "name": "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2024-04-10": {
+   "name": "Ramzan-Id (Id-Ul-Fitr)",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2024-04-11": {
+   "name": "Ramzan-Id (Id-Ul-Fitr) (1st Shawaal)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2024-04-13": {
+   "name": "Bohag Bihu/Cheiraoba/Baisakhi/Biju Festival",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Imphal",
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2024-04-15": {
+   "name": "Bohag Bihu/Himachal Day/Shad Suk Mynsiem",
+   "ni": [
+    "Guwahati",
+    "Shillong",
+    "Shimla"
+   ]
+  },
+  "2024-04-17": {
+   "name": "Shree Ram Navami (Chaite Dasain)",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Vijayawada"
+   ]
+  },
+  "2024-04-19": {
+   "name": "Lok Sabha General Elections 2024/Arunachal Pradesh Legislative Assembly Election 2024/Bye-Election to Tamil Nadu Legislative Assembly from Vilavancode Constituency, Kanniyakumari District",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Chennai",
+    "Dehradun",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kohima",
+    "Nagpur",
+    "Shillong"
+   ]
+  },
+  "2024-04-20": {
+   "name": "Garia Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2024-04-26": {
+   "name": "Lok Sabha General Elections 2024",
+   "ni": [
+    "Bengaluru",
+    "Jammu",
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2024-05-01": {
+   "name": "Maharashtra Din/May Day (Labour Day)",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Kochi",
+    "Kolkata",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Patna",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-05-07": {
+   "name": "Lok Sabha General Elections 2024",
+   "ni": [
+    "Ahmedabad",
+    "Bhopal",
+    "Panaji",
+    "Raipur"
+   ]
+  },
+  "2024-05-08": {
+   "name": "Birthday of Rabindranath Tagore",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2024-05-10": {
+   "name": "Basava Jayanti/Akshaya Tritiya",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2024-05-13": {
+   "name": "Lok Sabha General Elections 2024",
+   "ni": [
+    "Hyderabad",
+    "Kanpur",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2024-05-16": {
+   "name": "State Day",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2024-05-20": {
+   "name": "Lok Sabha General Elections 2024",
+   "ni": [
+    "Belapur",
+    "Lucknow",
+    "Mumbai"
+   ]
+  },
+  "2024-05-23": {
+   "name": "Buddha Pournima",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Dehradun",
+    "Itanagar",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2024-05-25": {
+   "name": "Nazrul Jayanti/Lok Sabha General Elections 2024",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar"
+   ]
+  },
+  "2024-05-30": {
+   "name": "Incessant rains due to the effect of Cyclone Remal and subsequent flood",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2024-05-31": {
+   "name": "Incessant rains due to the effect of Cyclone Remal and subsequent flood",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2024-06-01": {
+   "name": "Lok Sabha General Elections 2024",
+   "ni": [
+    "Chandigarh",
+    "Shimla"
+   ]
+  },
+  "2024-06-10": {
+   "name": "Martyrdom Day of Sri Guru Arjun Dev ji",
+   "ni": [
+    "Chandigarh"
+   ]
+  },
+  "2024-06-15": {
+   "name": "YMA Day/Raja Sankranti",
+   "ni": [
+    "Aizawl",
+    "Bhubaneswar"
+   ]
+  },
+  "2024-06-17": {
+   "name": "Bakri ID (Id-Uz-Zuha)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-06-18": {
+   "name": "Bakri ID (Id-Uz-Zuha)",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2024-06-22": {
+   "name": "Guru Hargobind Ji’s Birthday",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2024-06-26": {
+   "name": "Poll day for Municipal & Town Council Elections in the state of Nagaland",
+   "ni": [
+    "Kohima"
+   ]
+  },
+  "2024-07-03": {
+   "name": "Beh Dienkhlam/Incessant rains",
+   "ni": [
+    "Imphal",
+    "Shillong"
+   ]
+  },
+  "2024-07-05": {
+   "name": "Incessant rains",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2024-07-06": {
+   "name": "MHIP Day",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2024-07-08": {
+   "name": "Kang (Rathajatra)/Ratha Yatra",
+   "ni": [
+    "Bhubaneswar",
+    "Imphal"
+   ]
+  },
+  "2024-07-09": {
+   "name": "Drukpa Tshe-zi",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2024-07-16": {
+   "name": "Harela",
+   "ni": [
+    "Dehradun"
+   ]
+  },
+  "2024-07-17": {
+   "name": "Muharram/Ashoora/U Tirot Sing Day",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2024-07-20": {
+   "name": "Kharchi Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2024-08-03": {
+   "name": "Ker Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2024-08-08": {
+   "name": "Tendong Lho Rum Faat",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2024-08-13": {
+   "name": "Patriot’s Day",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2024-08-15": {
+   "name": "Independence Day/Parsi New Year (Shahenshahi)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-08-19": {
+   "name": "Raksha Bandhan/Jhulana Purnima/Birthday of Bir Bikram Kishore Manikya Bahadur",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Bhopal",
+    "Bhubaneswar",
+    "Dehradun",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Shimla"
+   ]
+  },
+  "2024-08-20": {
+   "name": "Sree Narayana Guru Jayanthi",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2024-08-26": {
+   "name": "Janmashtami (Shravan Vad-8)/Krishna Jayanthi",
+   "ni": [
+    "Ahmedabad",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2024-09-04": {
+   "name": "Tirubhav Tithi of Srimanta Sankardeva",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2024-09-07": {
+   "name": "Ganesh Chaturthi/Samvatsari (Chaturthi Paksha)/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Hyderabad",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Vijayawada"
+   ]
+  },
+  "2024-09-09": {
+   "name": "Nuakhai",
+   "ni": [
+    "Bhubaneswar"
+   ]
+  },
+  "2024-09-14": {
+   "name": "Karma Puja/First Onam",
+   "ni": [
+    "Kochi",
+    "Ranchi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2024-09-16": {
+   "name": "Milad-un-Nabi or Id-e Milad (Birthday of Prophet Mohammad) (bara vafat)",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Dehradun",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-09-17": {
+   "name": "Indrajatra/Id-e-Milad (Milad-Un-Nabi)",
+   "ni": [
+    "Chennai",
+    "Gangtok"
+   ]
+  },
+  "2024-09-18": {
+   "name": "Pang-Lhabsol/Id-E-Milad/Unitarian Anniversary Day",
+   "ni": [
+    "Belapur",
+    "Gangtok",
+    "Mumbai",
+    "Shillong"
+   ]
+  },
+  "2024-09-20": {
+   "name": "Friday following Eid-i-Milad-ul-Nabi",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2024-09-21": {
+   "name": "Sree Narayana Guru Samadhi Day",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2024-09-23": {
+   "name": "Birthday of Maharaja Hari Singh Ji",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2024-09-25": {
+   "name": "General Elections to the State Legislative Assembly 2024",
+   "ni": [
+    "Srinagar"
+   ]
+  },
+  "2024-10-01": {
+   "name": "General Elections to the State Legislative Assembly 2024",
+   "ni": [
+    "Jammu"
+   ]
+  },
+  "2024-10-02": {
+   "name": "Mahatma Gandhi Jayanti/Mahalaya Amavasye",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-10-03": {
+   "name": "Navratra Sthapna/Maharaja Agrasen Jayanti",
+   "ni": [
+    "Chandigarh",
+    "Jaipur"
+   ]
+  },
+  "2024-10-10": {
+   "name": "Durga Puja/Dussehra (Maha Saptami)",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Kohima",
+    "Kolkata"
+   ]
+  },
+  "2024-10-11": {
+   "name": "Dusshera (Mahashtami/Mahanavami)/Ayudha Pooja/Durga Puja (Dasain)/Durga Ashtami",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Gangtok",
+    "Guwahati",
+    "Imphal",
+    "Itanagar",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2024-10-12": {
+   "name": "Dasara/Dussehra (Mahanavami/Vijayadashmi)/Durga Puja (Dasain)",
+   "ni": [
+    "Agartala",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-10-14": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2024-10-15": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2024-10-16": {
+   "name": "Lakshmi Puja",
+   "ni": [
+    "Agartala",
+    "Kolkata"
+   ]
+  },
+  "2024-10-17": {
+   "name": "Maharshi Valmiki Jayanti/Kati Bihu",
+   "ni": [
+    "Bengaluru",
+    "Guwahati",
+    "Shimla"
+   ]
+  },
+  "2024-10-24": {
+   "name": "*The office of Reserve Bank of India, New Delhi will close at 1400 hours on October 24, 2024 (Thursday)",
+   "ni": [
+    "New Delhi"
+   ]
+  },
+  "2024-10-26": {
+   "name": "Accession Day",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2024-10-31": {
+   "name": "Diwali (Deepavali)/Kali Puja/Sardar Vallabhbhai Patel's Birthday/Naraka Chaturdashi",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-11-01": {
+   "name": "Diwali Amavasya (Laxmi Pujan)/Deepawali/Kut/Kannada Rajyothsava/Govardhan Pooja",
+   "ni": [
+    "Agartala",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Imphal",
+    "Jammu",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Raipur",
+    "Shillong",
+    "Srinagar"
+   ]
+  },
+  "2024-11-02": {
+   "name": "Diwali (Bali Pratipada)/Balipadyami/Laxmi Puja (Deepawali)/Govardhan Pooja/Vikram Samvant New Year Day",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Dehradun",
+    "Gangtok",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2024-11-07": {
+   "name": "Chhath (Evening Arghya)",
+   "ni": [
+    "Kolkata",
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2024-11-08": {
+   "name": "Chhath (Morning Arghya)/Wangala Festival",
+   "ni": [
+    "Patna",
+    "Ranchi",
+    "Shillong"
+   ]
+  },
+  "2024-11-12": {
+   "name": "Egaas-Bagwaal/Nongkrem Dance",
+   "ni": [
+    "Dehradun",
+    "Shillong"
+   ]
+  },
+  "2024-11-13": {
+   "name": "Assembly General Election, 2024",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2024-11-15": {
+   "name": "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima",
+   "ni": [
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2024-11-18": {
+   "name": "Kanakadasa Jayanti",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2024-11-20": {
+   "name": "Assembly General Election, 2024",
+   "ni": [
+    "Belapur",
+    "Kanpur",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2024-11-23": {
+   "name": "Seng Kutsnem",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2024-12-03": {
+   "name": "Feast of St. Francis Xavier",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2024-12-12": {
+   "name": "Pa-Togan Nengminja Sangma",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2024-12-18": {
+   "name": "Death Anniversary of U SoSo Tham",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2024-12-19": {
+   "name": "Goa Liberation Day",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2024-12-24": {
+   "name": "Christmas Eve",
+   "ni": [
+    "Aizawl",
+    "Kohima",
+    "Shillong"
+   ]
+  },
+  "2024-12-25": {
+   "name": "Christmas",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2024-12-26": {
+   "name": "Christmas Celebration",
+   "ni": [
+    "Aizawl",
+    "Kohima",
+    "Shillong"
+   ]
+  },
+  "2024-12-27": {
+   "name": "Christmas Celebration",
+   "ni": [
+    "Bengaluru",
+    "Bengaluru",
+    "Kohima",
+    "Kohima"
+   ]
+  },
+  "2024-12-30": {
+   "name": "U Kiang Nangbah",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2024-12-31": {
+   "name": "New Year’s Eve/Lossong/Namsoong",
+   "ni": [
+    "Aizawl",
+    "Gangtok"
+   ]
+  }
+ }
+}

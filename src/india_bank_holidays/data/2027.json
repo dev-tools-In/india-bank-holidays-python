@@ -1,0 +1,1027 @@
+{
+ "regions": [
+  "Agartala",
+  "Ahmedabad",
+  "Aizawl",
+  "Bengaluru",
+  "Bhubaneswar",
+  "Chennai",
+  "Dehradun",
+  "Gangtok",
+  "Guwahati",
+  "Hyderabad",
+  "Imphal",
+  "Itanagar",
+  "Jaipur",
+  "Kanpur",
+  "Kochi",
+  "Kohima",
+  "Kolkata",
+  "Lucknow",
+  "New Delhi",
+  "Panaji",
+  "Patna",
+  "Raipur",
+  "Ranchi",
+  "Shillong",
+  "Shimla",
+  "Thiruvananthapuram",
+  "Vijayawada"
+ ],
+ "holidays": {
+  "2027-01-01": {
+   "name": "New Year’s Day",
+   "ni": [
+    "Aizawl",
+    "Chennai",
+    "Gangtok",
+    "Imphal",
+    "Itanagar",
+    "Kohima",
+    "Kolkata",
+    "Shillong"
+   ]
+  },
+  "2027-01-02": {
+   "name": "New Year’s Day Celebration/Mannam Jayanthi",
+   "ni": [
+    "Aizawl",
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-01-11": {
+   "name": "Missionary Day",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2027-01-12": {
+   "name": "Birth Day of Swami Vivekananda",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2027-01-14": {
+   "name": "Makar Sankranti",
+   "ni": [
+    "Ahmedabad",
+    "Bhubaneswar",
+    "Itanagar",
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2027-01-15": {
+   "name": "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu",
+   "ni": [
+    "Bengaluru",
+    "Chennai",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Vijayawada"
+   ]
+  },
+  "2027-01-16": {
+   "name": "Thiruvalluvar Day",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2027-01-19": {
+   "name": "Imoinu",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2027-01-20": {
+   "name": "Gaan-Ngai",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2027-01-22": {
+   "name": "Thai Poosam",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2027-01-23": {
+   "name": "Birthday of Netaji Subhash Chandra Bose",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Kolkata"
+   ]
+  },
+  "2027-01-26": {
+   "name": "Republic Day",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-02-11": {
+   "name": "Saraswati Puja (Sree Panchami)/Basanta Panchami",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Kolkata"
+   ]
+  },
+  "2027-02-15": {
+   "name": "Lui-Ngai-Ni",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2027-02-20": {
+   "name": "State Day/Statehood Day/Sant Ravidas Jayanti",
+   "ni": [
+    "Aizawl",
+    "Itanagar",
+    "Kanpur",
+    "Lucknow",
+    "Raipur"
+   ]
+  },
+  "2027-03-05": {
+   "name": "Chapchar Kut",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2027-03-06": {
+   "name": "Maha Shivratri (Maha vad-13)",
+   "ni": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Dehradun",
+    "Hyderabad",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-03-10": {
+   "name": "Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-03-22": {
+   "name": "Holi/Bihar Diwas/Holika Dahan/Dol Jatra",
+   "ni": [
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Vijayawada"
+   ]
+  },
+  "2027-03-23": {
+   "name": "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bhubaneswar",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "New Delhi",
+    "Patna",
+    "Ranchi",
+    "Shillong",
+    "Shimla"
+   ]
+  },
+  "2027-03-24": {
+   "name": "Holi",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2027-03-25": {
+   "name": "Maundy Thursday",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-03-26": {
+   "name": "Good Friday",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-04-01": {
+   "name": "Yearly Closing of Banks Account",
+   "close": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-04-05": {
+   "name": "Babu Jagjivan Ram’s Birthday",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2027-04-07": {
+   "name": "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day",
+   "ni": [
+    "Bengaluru",
+    "Chennai",
+    "Hyderabad",
+    "Imphal",
+    "Panaji",
+    "Vijayawada"
+   ]
+  },
+  "2027-04-09": {
+   "name": "Sarhul",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2027-04-14": {
+   "name": "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Panaji",
+    "Patna",
+    "Ranchi",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-04-15": {
+   "name": "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bhubaneswar",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Ranchi",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-04-16": {
+   "name": "Bohag Bihu",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2027-04-19": {
+   "name": "Mahavir Janma Kalyanak/Mahavir Jayanti",
+   "ni": [
+    "Ahmedabad",
+    "Chennai",
+    "Jaipur",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi"
+   ]
+  },
+  "2027-04-21": {
+   "name": "Garia Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2027-05-01": {
+   "name": "May Day (Labour Day)",
+   "ni": [
+    "Bengaluru",
+    "Chennai",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Kochi",
+    "Kolkata",
+    "Panaji",
+    "Patna",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-05-08": {
+   "name": "Bhagvan Shree Parshuram Jayanti (Vaishakh sud-2)",
+   "ni": [
+    "Ahmedabad"
+   ]
+  },
+  "2027-05-17": {
+   "name": "Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-05-20": {
+   "name": "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Dehradun",
+    "Itanagar",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shimla"
+   ]
+  },
+  "2027-05-26": {
+   "name": "Birthday of Kazi Nazrul Islam",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2027-06-15": {
+   "name": "YMA Day/Raja Sankranti/Muharram (Yaom-E-Shahadath)/10th Moharam",
+   "ni": [
+    "Aizawl",
+    "Bhubaneswar",
+    "Chennai",
+    "Hyderabad"
+   ]
+  },
+  "2027-06-16": {
+   "name": "Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Bengaluru",
+    "Jaipur",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Vijayawada"
+   ]
+  },
+  "2027-06-18": {
+   "name": "Sant Guru Kabir Jayanti/Saga Dawa",
+   "ni": [
+    "Gangtok",
+    "Shimla"
+   ]
+  },
+  "2027-06-30": {
+   "name": "Remna Ni",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2027-07-05": {
+   "name": "Kang (Rathajatra)/Ratha Yatra",
+   "ni": [
+    "Bhubaneswar",
+    "Imphal"
+   ]
+  },
+  "2027-07-06": {
+   "name": "MHIP Day/Birthday of Dr. Syama Prasad Mookerjee",
+   "ni": [
+    "Aizawl",
+    "Kolkata"
+   ]
+  },
+  "2027-07-12": {
+   "name": "Beh Deinkhlam",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2027-07-13": {
+   "name": "Bhanu Jayanti",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2027-07-17": {
+   "name": "Death Anniversary of U Tirot Sing/Harela",
+   "ni": [
+    "Dehradun",
+    "Shillong"
+   ]
+  },
+  "2027-07-27": {
+   "name": "Ker Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2027-08-06": {
+   "name": "Drukpa She-Zi",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2027-08-13": {
+   "name": "Patriot’s Day",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2027-08-14": {
+   "name": "Milad-i-Sherif (Birthday of Prophet Muhammed)",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-08-17": {
+   "name": "Raksha Bandhan/Jhulana Purnima",
+   "ni": [
+    "Ahmedabad",
+    "Bhubaneswar",
+    "Dehradun",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2027-08-19": {
+   "name": "Birthday of Maharaja Bir Bikram Kishore Manikya Bahadur",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2027-08-24": {
+   "name": "Janmashtami/Sreekrishna Jayanthi",
+   "ni": [
+    "Bhubaneswar",
+    "Dehradun",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-08-25": {
+   "name": "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi",
+   "ni": [
+    "Ahmedabad",
+    "Chennai",
+    "Gangtok",
+    "Jaipur",
+    "Kolkata",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla"
+   ]
+  },
+  "2027-08-26": {
+   "name": "Sri Krishna Astami",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2027-08-28": {
+   "name": "Ayyan Kali Jayanthi",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-09-02": {
+   "name": "Tirubhav Tithi of Srimanta Sankardeva",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2027-09-04": {
+   "name": "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata",
+   "ni": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Hyderabad",
+    "Panaji",
+    "Vijayawada"
+   ]
+  },
+  "2027-09-11": {
+   "name": "First Onam/Karma Puja",
+   "ni": [
+    "Kochi",
+    "Ranchi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-09-15": {
+   "name": "Pang-Lhabsol/Sree Narayana Guru Jayanthi",
+   "ni": [
+    "Gangtok",
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-09-22": {
+   "name": "Sree Narayana Guru Samadhi",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-09-29": {
+   "name": "Mahalaya Amavasye",
+   "ni": [
+    "Bengaluru",
+    "Kolkata"
+   ]
+  },
+  "2027-09-30": {
+   "name": "Navratra Sthapna",
+   "ni": [
+    "Jaipur"
+   ]
+  },
+  "2027-10-02": {
+   "name": "Mahatma Gandhi’s Jayanti",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-10-06": {
+   "name": "Maha Saptami/Durga Puja",
+   "ni": [
+    "Agartala",
+    "Kolkata"
+   ]
+  },
+  "2027-10-07": {
+   "name": "Maha Ashtami/Dussehra/Durga Puja/Durgashtami",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Guwahati",
+    "Itanagar",
+    "Kolkata",
+    "Patna",
+    "Ranchi",
+    "Vijayawada"
+   ]
+  },
+  "2027-10-08": {
+   "name": "Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Bhubaneswar",
+    "Chennai",
+    "Guwahati",
+    "Imphal",
+    "Itanagar",
+    "Kanpur",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Ranchi",
+    "Shillong"
+   ]
+  },
+  "2027-10-09": {
+   "name": "Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Bengaluru",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-10-11": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2027-10-12": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2027-10-15": {
+   "name": "Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Kolkata",
+    "Shimla"
+   ]
+  },
+  "2027-10-18": {
+   "name": "Karva Chauth/Kati Bihu",
+   "ni": [
+    "Guwahati",
+    "Shimla"
+   ]
+  },
+  "2027-10-28": {
+   "name": "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali",
+   "ni": [
+    "Bengaluru",
+    "Chennai",
+    "Guwahati",
+    "Kochi",
+    "Kolkata",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2027-10-29": {
+   "name": "Diwali/Dussehra (Deepavali)/Laxmi Puja",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bhubaneswar",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kohima",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Vijayawada"
+   ]
+  },
+  "2027-10-30": {
+   "name": "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja",
+   "ni": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Dehradun",
+    "Gangtok",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2027-11-01": {
+   "name": "Kut/Kannada Rajyosthava",
+   "ni": [
+    "Bengaluru",
+    "Imphal"
+   ]
+  },
+  "2027-11-04": {
+   "name": "Chath Puja/Surya Shashti Dala Chhath (Sayein Arghya)",
+   "ni": [
+    "Kolkata",
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2027-11-05": {
+   "name": "Chath Puja/Surya Shashti Dala Chhath (Prath Arghya)",
+   "ni": [
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2027-11-10": {
+   "name": "Igas-Bagwal",
+   "ni": [
+    "Dehradun"
+   ]
+  },
+  "2027-11-12": {
+   "name": "Wangala Festival",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2027-11-16": {
+   "name": "Kanakadasa Jayanthi",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2027-11-23": {
+   "name": "Seng Kut Snem",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2027-12-01": {
+   "name": "Indigenous Faith Day/State Inauguration Day",
+   "ni": [
+    "Itanagar",
+    "Kohima"
+   ]
+  },
+  "2027-12-03": {
+   "name": "Feast of St. Francis Xavier",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2027-12-18": {
+   "name": "Death Anniversary of U SoSo Tham",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2027-12-24": {
+   "name": "Christmas Eve",
+   "ni": [
+    "Aizawl",
+    "Kohima",
+    "Shillong"
+   ]
+  },
+  "2027-12-25": {
+   "name": "Christmas Day",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2027-12-27": {
+   "name": "Christmas Celebration",
+   "ni": [
+    "Aizawl",
+    "Kohima"
+   ]
+  },
+  "2027-12-28": {
+   "name": "Christmas Celebration",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2027-12-29": {
+   "name": "Losoong / Namsoong",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2027-12-30": {
+   "name": "Death Anniversary of U Kiang Nongbah/Losoong / Namsoong",
+   "ni": [
+    "Gangtok",
+    "Shillong"
+   ]
+  },
+  "2027-12-31": {
+   "name": "New Year's Eve/Losoong / Namsoong",
+   "ni": [
+    "Aizawl",
+    "Gangtok"
+   ]
+  }
+ }
+}

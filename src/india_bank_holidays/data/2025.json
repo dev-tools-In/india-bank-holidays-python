@@ -1,0 +1,1256 @@
+{
+ "regions": [
+  "Agartala",
+  "Ahmedabad",
+  "Aizawl",
+  "Belapur",
+  "Bengaluru",
+  "Bhopal",
+  "Bhubaneswar",
+  "Chandigarh",
+  "Chennai",
+  "Dehradun",
+  "Gangtok",
+  "Guwahati",
+  "Hyderabad",
+  "Imphal",
+  "Itanagar",
+  "Jaipur",
+  "Jammu",
+  "Kanpur",
+  "Kochi",
+  "Kohima",
+  "Kolkata",
+  "Lucknow",
+  "Mumbai",
+  "Nagpur",
+  "New Delhi",
+  "Panaji",
+  "Patna",
+  "Raipur",
+  "Ranchi",
+  "Shillong",
+  "Shimla",
+  "Srinagar",
+  "Thiruvananthapuram",
+  "Vijayawada"
+ ],
+ "holidays": {
+  "2025-01-01": {
+   "name": "New Year’s Day/Loosong/Namsoong",
+   "ni": [
+    "Aizawl",
+    "Chennai",
+    "Gangtok",
+    "Imphal",
+    "Itanagar",
+    "Kohima",
+    "Kolkata",
+    "Shillong"
+   ]
+  },
+  "2025-01-02": {
+   "name": "Loosong/Namsoong/New Year Celebration",
+   "ni": [
+    "Aizawl",
+    "Gangtok"
+   ]
+  },
+  "2025-01-06": {
+   "name": "Sri Guru Gobind Singh’s Birthday",
+   "ni": [
+    "Chandigarh"
+   ]
+  },
+  "2025-01-11": {
+   "name": "Missionary Day/Imoinu Iratpa",
+   "ni": [
+    "Aizawl",
+    "Imphal"
+   ]
+  },
+  "2025-01-14": {
+   "name": "Makar Sankranti/Uttarayana Punyakala/Pongal/Maghe Sankranti/Magh Bihu/Birthday of Hazarat Ali",
+   "ni": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Kanpur",
+    "Lucknow",
+    "Vijayawada"
+   ]
+  },
+  "2025-01-15": {
+   "name": "Thiruvalluvar Day",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2025-01-16": {
+   "name": "Uzhavar Thirunal",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2025-01-23": {
+   "name": "Birthday of Netaji Subhas Chandra Bose/Vir Surendrasai Jayanti/General Elections to the Municipal Local Bodies",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Dehradun",
+    "Kolkata"
+   ]
+  },
+  "2025-02-03": {
+   "name": "Saraswati Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2025-02-11": {
+   "name": "Thai Poosam/Municipal Corporation General Election 2025",
+   "ni": [
+    "Chennai",
+    "Raipur"
+   ]
+  },
+  "2025-02-12": {
+   "name": "Sant Ravidas Jayanti/Guru Ravi Das’s Birthday/General Election to Local Councils 2025",
+   "ni": [
+    "Aizawl",
+    "Kanpur",
+    "Lucknow",
+    "Shimla"
+   ]
+  },
+  "2025-02-15": {
+   "name": "Lui-Ngai-Ni",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2025-02-19": {
+   "name": "Chhatrapati Shivaji Maharaj Jayanti",
+   "ni": [
+    "Belapur",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2025-02-20": {
+   "name": "Statehood Day/State Day",
+   "ni": [
+    "Aizawl",
+    "Itanagar"
+   ]
+  },
+  "2025-02-21": {
+   "name": "General Elections, 2025",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-02-26": {
+   "name": "Mahashivratri",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-02-28": {
+   "name": "Losar",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-03-07": {
+   "name": "Chapchar Kut",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2025-03-13": {
+   "name": "Holika Dahan/Attukal Pongala",
+   "ni": [
+    "Dehradun",
+    "Kanpur",
+    "Lucknow",
+    "Ranchi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2025-03-14": {
+   "name": "Holi (Second Day) - Dhuleti/Dhulandi/Dol Jatra",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2025-03-15": {
+   "name": "Holi/Yaosang 2nd Day",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Imphal",
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2025-03-22": {
+   "name": "Bihar Diwas",
+   "ni": [
+    "Patna"
+   ]
+  },
+  "2025-03-27": {
+   "name": "Shab-I-Qadr",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2025-03-28": {
+   "name": "Jumat-ul-Vida",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2025-03-31": {
+   "name": "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-04-01": {
+   "name": "To enable to Banks to close their yearly accounts/Sarhul",
+   "close": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-04-05": {
+   "name": "Babu Jagjivan Ram’s Birthday",
+   "ni": [
+    "Hyderabad"
+   ]
+  },
+  "2025-04-07": {
+   "name": "Shad Suk Mynsiem",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-04-10": {
+   "name": "Mahavir Janmakalyanak/Mahavir Jayanti",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Jaipur",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi"
+   ]
+  },
+  "2025-04-14": {
+   "name": "Dr. Babasaheb Ambedkar Jayanti/Vishu/Biju/Buisu Festival/Maha Vishuva Sankranti/Tamil New Year's Day/Bohag Bihu/Cheiraoba",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-04-15": {
+   "name": "Bengali New Year’s Day/Himachal Day/Bohag Bihu",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Itanagar",
+    "Kolkata",
+    "Shimla"
+   ]
+  },
+  "2025-04-16": {
+   "name": "Bohag Bihu",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2025-04-18": {
+   "name": "Good Friday",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-04-21": {
+   "name": "Garia Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2025-04-29": {
+   "name": "Bhagvan Shri Parshuram Jayanti",
+   "ni": [
+    "Shimla"
+   ]
+  },
+  "2025-04-30": {
+   "name": "Basava Jayanti/Akshaya Tritiya",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2025-05-01": {
+   "name": "Maharashtra Din/May Day (Labor Day)",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Kochi",
+    "Kolkata",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Patna",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-05-09": {
+   "name": "Birthday of Rabindranath Tagore",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2025-05-12": {
+   "name": "Buddha Pournima",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Dehradun",
+    "Itanagar",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2025-05-16": {
+   "name": "State Day",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-05-26": {
+   "name": "Birthday of Kazi Nazrul Islam",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2025-05-29": {
+   "name": "Maharana Pratap Jayanti",
+   "ni": [
+    "Shimla"
+   ]
+  },
+  "2025-06-07": {
+   "name": "Bakri ID (Id-Uz-Zuha)",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-06-11": {
+   "name": "Sant Guru Kabir Jayanti/Saga Dawa",
+   "ni": [
+    "Gangtok",
+    "Shimla"
+   ]
+  },
+  "2025-06-27": {
+   "name": "Ratha Yatra/Kang (Rathajatra)",
+   "ni": [
+    "Bhubaneswar",
+    "Imphal"
+   ]
+  },
+  "2025-06-30": {
+   "name": "Remna Ni",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2025-07-03": {
+   "name": "Kharchi Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2025-07-05": {
+   "name": "Guru Hargobind Ji’s Birthday",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2025-07-14": {
+   "name": "Beh Deinkhlam",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-07-16": {
+   "name": "Harela",
+   "ni": [
+    "Dehradun"
+   ]
+  },
+  "2025-07-17": {
+   "name": "Death Anniversary of U Tirot Singh",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-07-19": {
+   "name": "Ker Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2025-07-22": {
+   "name": "Demise of Shri V.S.Achuthanandan, former Chief Minister of Kerala",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2025-07-28": {
+   "name": "Drukpa Tshe-zi",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-08-08": {
+   "name": "Tendong Lho Rum Faat",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-08-09": {
+   "name": "Raksha Bandhan/Jhulana Purnima",
+   "ni": [
+    "Ahmedabad",
+    "Bhopal",
+    "Bhubaneswar",
+    "Dehradun",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Shimla"
+   ]
+  },
+  "2025-08-13": {
+   "name": "Patriot’s Day",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2025-08-15": {
+   "name": "Independence Day/Parsi New Year (Shahenshahi)/Janmashtami",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-08-16": {
+   "name": "Janmashtami (Shravan Vad-8)/Krishna Jayanthi",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Bhopal",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2025-08-19": {
+   "name": "Birthday of Maharaja Bir Bikram Kishore Manikya Bahadur",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2025-08-25": {
+   "name": "Tirubhav Tithi of Srimanta Sankardeva",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2025-08-27": {
+   "name": "Ganesh Chaturthi/Samvatsari (Chaturthi Paksha)/Varasiddhi Vinayaka Vrata/Ganesh Puja/Vinayakar Chathurthi",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Hyderabad",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Vijayawada"
+   ]
+  },
+  "2025-08-28": {
+   "name": "Ganesh Chaturthi (2nd Day)/Nuakhai",
+   "ni": [
+    "Bhubaneswar",
+    "Panaji"
+   ]
+  },
+  "2025-09-03": {
+   "name": "Karma Puja",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2025-09-04": {
+   "name": "First Onam",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2025-09-05": {
+   "name": "Id-E-Milad/Milad-un-Nabi or Id-e Milad (Birthday of Prophet Mohammad) (bara vafat)/Thiruvonam/Milad-i-Sherif",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Dehradun",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-09-06": {
+   "name": "Id-e-Milad (Milad-Un-Nabi)/Indrajatra",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-09-08": {
+   "name": "Id-E-Milad",
+   "ni": [
+    "Mumbai"
+   ]
+  },
+  "2025-09-12": {
+   "name": "Friday following Eid-i-Milad-ul-Nabi",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2025-09-18": {
+   "name": "Unitarian Anniversary Day",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-09-22": {
+   "name": "Navratra Sthapna",
+   "ni": [
+    "Jaipur"
+   ]
+  },
+  "2025-09-23": {
+   "name": "Birthday of Maharaja Hari Singh Ji",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2025-09-29": {
+   "name": "Maha Saptami/Durga Puja",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Kolkata"
+   ]
+  },
+  "2025-09-30": {
+   "name": "Maha Ashtami/Durga Ashtami/Durga Puja",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Guwahati",
+    "Imphal",
+    "Jaipur",
+    "Kolkata",
+    "Patna",
+    "Ranchi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2025-10-01": {
+   "name": "Navaratri Ends/Maha Navami/Dussehra/Ayudhapooja, Vijayadasami/Durga Puja (Dasain)",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Itanagar",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Ranchi",
+    "Shillong",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2025-10-02": {
+   "name": "Mahatma Gandhi Jayanti/Dasara/Vijaya Dashami/Dussehra/Durga Puja (Dasain)/Janmotsav of Sri Sri Sankardeva",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-10-03": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-10-04": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-10-06": {
+   "name": "Lakshmi Puja",
+   "ni": [
+    "Agartala",
+    "Kolkata"
+   ]
+  },
+  "2025-10-07": {
+   "name": "Maharshi Valmiki Jayanti/Kumar Purnima",
+   "ni": [
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Shimla"
+   ]
+  },
+  "2025-10-10": {
+   "name": "Karva Chauth",
+   "ni": [
+    "Shimla"
+   ]
+  },
+  "2025-10-18": {
+   "name": "Kati Bihu",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2025-10-20": {
+   "name": "Diwali (Deepavali)/Naraka Chaturdashi/Kali Puja",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "New Delhi",
+    "Panaji",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-10-21": {
+   "name": "Diwali Amavasya (Laxmi Pujan)/Deepawali/Govardhan Pooja",
+   "ni": [
+    "Belapur",
+    "Bhopal",
+    "Gangtok",
+    "Guwahati",
+    "Imphal",
+    "Jammu",
+    "Mumbai",
+    "Nagpur",
+    "Raipur",
+    "Srinagar"
+   ]
+  },
+  "2025-10-22": {
+   "name": "Diwali (Bali Pratipada)/Vikram Samvant New Year Day/Govardhan Pooja/Balipadyami, Laxmi Puja (Deepawali)",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Dehradun",
+    "Gangtok",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2025-10-23": {
+   "name": "Bhai Bij/Bhaidooj/Chitragupt Jayanti/Laxmi Puja (Deepawali)/Bhratridwitiya/Ningol Chakkouba",
+   "ni": [
+    "Ahmedabad",
+    "Gangtok",
+    "Imphal",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Shimla"
+   ]
+  },
+  "2025-10-27": {
+   "name": "Chath Puja (Evening Puja)",
+   "ni": [
+    "Kolkata",
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2025-10-28": {
+   "name": "Chath Puja (Morning Puja)",
+   "ni": [
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2025-10-31": {
+   "name": "Sardar Vallabhbhai Patel's Birthday",
+   "ni": [
+    "Ahmedabad"
+   ]
+  },
+  "2025-11-01": {
+   "name": "Kannada Rajyothsava/Igas-Bagwal",
+   "ni": [
+    "Bengaluru",
+    "Dehradun"
+   ]
+  },
+  "2025-11-05": {
+   "name": "Guru Nanak Jayanti/Kartika Purnima/Rahas Purnima",
+   "ni": [
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2025-11-06": {
+   "name": "Nongkrem Dance/Bihar Legislative Assembly General Election, 2025",
+   "ni": [
+    "Patna",
+    "Shillong"
+   ]
+  },
+  "2025-11-07": {
+   "name": "Wangala Festival",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-11-08": {
+   "name": "Kanakadasa Jayanthi",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2025-11-15": {
+   "name": "Birsa Munda Birth Anniversary / State Formation Day",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2025-12-01": {
+   "name": "State Inauguration Day/Indigenous Faith Day",
+   "ni": [
+    "Itanagar",
+    "Kohima"
+   ]
+  },
+  "2025-12-03": {
+   "name": "Feast of St. Francis Xavier",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2025-12-09": {
+   "name": "General election to Local Government Institutions 2025",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2025-12-12": {
+   "name": "Death Anniversary of Pa Togan Nengminja Sangma",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-12-15": {
+   "name": "General Election to the Panchayati Raj institutions and Municipality across Arunachal Pradesh",
+   "ni": [
+    "Itanagar"
+   ]
+  },
+  "2025-12-18": {
+   "name": "Death Anniversary of U SoSo Tham",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-12-19": {
+   "name": "Goa Liberation Day",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2025-12-20": {
+   "name": "Losoong / Namsoong",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-12-22": {
+   "name": "Losoong / Namsoong",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2025-12-23": {
+   "name": "Holiday for Bank employees in Nagaland (notification No. GAB/GEN/16/2010)",
+   "ni": [
+    "Kohima"
+   ]
+  },
+  "2025-12-24": {
+   "name": "Christmas Eve",
+   "ni": [
+    "Aizawl",
+    "Kohima",
+    "Shillong"
+   ]
+  },
+  "2025-12-25": {
+   "name": "Christmas",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2025-12-26": {
+   "name": "Christmas Celebration",
+   "ni": [
+    "Aizawl",
+    "Kohima",
+    "Shillong"
+   ]
+  },
+  "2025-12-27": {
+   "name": "Christmas",
+   "ni": [
+    "Kohima"
+   ]
+  },
+  "2025-12-30": {
+   "name": "Death Anniversary of U Kiang Nangbah",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2025-12-31": {
+   "name": "New Year's Eve/Imoinu Iratpa",
+   "ni": [
+    "Aizawl",
+    "Imphal"
+   ]
+  }
+ }
+}

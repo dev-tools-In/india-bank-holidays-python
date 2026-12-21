@@ -1,0 +1,1304 @@
+{
+ "regions": [
+  "Agartala",
+  "Ahmedabad",
+  "Aizawl",
+  "Belapur",
+  "Bengaluru",
+  "Bhopal",
+  "Bhubaneswar",
+  "Chandigarh",
+  "Chennai",
+  "Dehradun",
+  "Gangtok",
+  "Guwahati",
+  "Hyderabad",
+  "Imphal",
+  "Itanagar",
+  "Jaipur",
+  "Jammu",
+  "Kanpur",
+  "Kochi",
+  "Kohima",
+  "Kolkata",
+  "Lucknow",
+  "Mumbai",
+  "Nagpur",
+  "New Delhi",
+  "Panaji",
+  "Patna",
+  "Raipur",
+  "Ranchi",
+  "Shillong",
+  "Shimla",
+  "Srinagar",
+  "Thiruvananthapuram",
+  "Vijayawada"
+ ],
+ "holidays": {
+  "2026-01-01": {
+   "name": "New Year’s Day/Gaan-Ngai",
+   "ni": [
+    "Aizawl",
+    "Chennai",
+    "Gangtok",
+    "Imphal",
+    "Itanagar",
+    "Kohima",
+    "Kolkata",
+    "Shillong"
+   ]
+  },
+  "2026-01-02": {
+   "name": "New Year Celebration/Mannam Jayanthi",
+   "ni": [
+    "Aizawl",
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-01-03": {
+   "name": "Birthday of Hazrat Ali",
+   "ni": [
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2026-01-12": {
+   "name": "Birth Day of Swami Vivekananda",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2026-01-14": {
+   "name": "Makar Sankranti/Magh Bihu",
+   "ni": [
+    "Ahmedabad",
+    "Bhubaneswar",
+    "Guwahati",
+    "Itanagar"
+   ]
+  },
+  "2026-01-15": {
+   "name": "Uttarayana Punyakala/Pongal/Maghe Sankranti/Makara Sankranti/Election to Municipal Corporations in Maharashtra",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Gangtok",
+    "Hyderabad",
+    "Kanpur",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Vijayawada"
+   ]
+  },
+  "2026-01-16": {
+   "name": "Thiruvalluvar Day/Kanuma",
+   "ni": [
+    "Chennai",
+    "Vijayawada"
+   ]
+  },
+  "2026-01-17": {
+   "name": "Uzhavar Thirunal",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2026-01-23": {
+   "name": "Birthday of Netaji Subhas Chandra Bose/Saraswati Puja (Shree Panchami)/Vir Surendrasai Jayanti/Basanta Panchami",
+   "ni": [
+    "Agartala",
+    "Bhubaneswar",
+    "Kolkata"
+   ]
+  },
+  "2026-01-26": {
+   "name": "Republic Day",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-02-18": {
+   "name": "Losar",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-02-19": {
+   "name": "Chhatrapati Shivaji Maharaj Jayanti",
+   "ni": [
+    "Belapur",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2026-02-20": {
+   "name": "State Day/Statehood Day",
+   "ni": [
+    "Aizawl",
+    "Itanagar"
+   ]
+  },
+  "2026-02-23": {
+   "name": "Municipal (General) Election 2026",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2026-03-02": {
+   "name": "Holika Dahan",
+   "ni": [
+    "Kanpur",
+    "Lucknow"
+   ]
+  },
+  "2026-03-03": {
+   "name": "Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala",
+   "ni": [
+    "Belapur",
+    "Bhopal",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Jaipur",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Patna",
+    "Ranchi",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-03-04": {
+   "name": "Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Imphal",
+    "Itanagar",
+    "Jammu",
+    "Kanpur",
+    "Kohima",
+    "Lucknow",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla"
+   ]
+  },
+  "2026-03-13": {
+   "name": "Chapchar Kut/Jumat-ul-Vida",
+   "ni": [
+    "Aizawl",
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2026-03-17": {
+   "name": "Shab-I-Qadr",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2026-03-19": {
+   "name": "Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Chennai",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2026-03-20": {
+   "name": "Eid-Ul-Fitr (Ramzan)",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-03-21": {
+   "name": "Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2026-03-26": {
+   "name": "Shree Ram Navami",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Chandigarh",
+    "Dehradun",
+    "Jaipur",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "Shimla"
+   ]
+  },
+  "2026-03-27": {
+   "name": "Shree Ram Navami (Chaite Dasain)",
+   "ni": [
+    "Bhopal",
+    "Bhubaneswar",
+    "Gangtok",
+    "Hyderabad",
+    "Patna",
+    "Ranchi",
+    "Vijayawada"
+   ]
+  },
+  "2026-03-30": {
+   "name": "Mahavir Jayanti",
+   "ni": [
+    "Bengaluru",
+    "Bhopal"
+   ]
+  },
+  "2026-03-31": {
+   "name": "Mahavir Janmakalyanak/Mahavir Jayanti",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Chennai",
+    "Jaipur",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi"
+   ]
+  },
+  "2026-04-01": {
+   "name": "To enable to Banks to close their yearly accounts",
+   "close": [
+    "Agartala",
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-04-02": {
+   "name": "Maundy Thursday",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-04-03": {
+   "name": "Good Friday",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-04-09": {
+   "name": "General Election to Kerala Legislative Assembly 2026",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-04-13": {
+   "name": "Shad Suk Mynsiem",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-04-14": {
+   "name": "Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Ranchi",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-04-15": {
+   "name": "Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day",
+   "ni": [
+    "Agartala",
+    "Guwahati",
+    "Itanagar",
+    "Kochi",
+    "Kolkata",
+    "Shimla",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-04-16": {
+   "name": "Bohag Bihu",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2026-04-20": {
+   "name": "Basava Jayanti / Akshaya Tritiya",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2026-04-21": {
+   "name": "Garia Puja/General Election to Aizawl Municipal Corporation, 2026",
+   "ni": [
+    "Agartala",
+    "Aizawl"
+   ]
+  },
+  "2026-04-23": {
+   "name": "General Elections to Tamil Nadu Legislative Assembly 2026",
+   "ni": [
+    "Chennai"
+   ]
+  },
+  "2026-04-29": {
+   "name": "General Elections to West Bengal Legislative Assembly 2026",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2026-05-01": {
+   "name": "Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-05-09": {
+   "name": "Birthday of Rabindranath Tagore",
+   "ni": [
+    "Kolkata"
+   ]
+  },
+  "2026-05-16": {
+   "name": "State Day",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-05-26": {
+   "name": "Birthday of Kazi Nazrul Islam",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2026-05-27": {
+   "name": "Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha",
+   "ni": [
+    "Guwahati",
+    "Jammu",
+    "Kochi",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-05-28": {
+   "name": "Bakri ID (Id-Uz-Zuha)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Hyderabad",
+    "Imphal",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-06-15": {
+   "name": "YMA Day/Raja Sankranti",
+   "ni": [
+    "Aizawl",
+    "Bhubaneswar"
+   ]
+  },
+  "2026-06-22": {
+   "name": "Rev Thomas Jones",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-06-26": {
+   "name": "Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Hyderabad",
+    "Jammu",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Vijayawada"
+   ]
+  },
+  "2026-06-29": {
+   "name": "Sant Guru Kabir Jayanti",
+   "ni": [
+    "Shimla"
+   ]
+  },
+  "2026-06-30": {
+   "name": "Remna Ni",
+   "ni": [
+    "Aizawl"
+   ]
+  },
+  "2026-07-06": {
+   "name": "MHIP Day/Birth Anniversary of Dr. Syama Prasad Mookerjee",
+   "ni": [
+    "Aizawl",
+    "Kolkata"
+   ]
+  },
+  "2026-07-09": {
+   "name": "Beh Deinkhlam",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-07-16": {
+   "name": "Ratha Yatra/Kang (Rathajatra)/Harela",
+   "ni": [
+    "Bhubaneswar",
+    "Dehradun",
+    "Imphal"
+   ]
+  },
+  "2026-07-17": {
+   "name": "Death Anniversary of U Tirot Singh",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-07-18": {
+   "name": "Drukpa Tshe-zi",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-07-22": {
+   "name": "Kharchi Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2026-08-04": {
+   "name": "Ker Puja",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2026-08-08": {
+   "name": "Tendong Lho Rum Faat",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-08-13": {
+   "name": "Patriot’s Day",
+   "ni": [
+    "Imphal"
+   ]
+  },
+  "2026-08-15": {
+   "name": "Independence Day/Parsi New Year (Shahenshahi)",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-08-19": {
+   "name": "Birthday of Maharaja Bir Bikram Kishore Manikya Bahadur",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2026-08-25": {
+   "name": "First Onam/Milad-i-Sherif (Birthday of Prophet Muhammed)",
+   "ni": [
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-08-26": {
+   "name": "Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Chennai",
+    "Dehradun",
+    "Hyderabad",
+    "Imphal",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-08-28": {
+   "name": "Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi",
+   "ni": [
+    "Ahmedabad",
+    "Bhopal",
+    "Dehradun",
+    "Gangtok",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Lucknow",
+    "Raipur",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-09-04": {
+   "name": "Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi",
+   "ni": [
+    "Ahmedabad",
+    "Aizawl",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Hyderabad",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-09-11": {
+   "name": "Elections in the jurisdiction of Jaipur Municipal Corporation",
+   "ni": [
+    "Jaipur"
+   ]
+  },
+  "2026-09-12": {
+   "name": "Tirubhav Tithi of Srimanta Sankardeva",
+   "ni": [
+    "Guwahati"
+   ]
+  },
+  "2026-09-14": {
+   "name": "Ganesh Chaturthi/Ganesh Puja/Varasiddhi Vinayaka Vrata/Vinayakar Chathurthi/Hartalika",
+   "ni": [
+    "Belapur",
+    "Bengaluru",
+    "Bhubaneswar",
+    "Chennai",
+    "Hyderabad",
+    "Mumbai",
+    "Nagpur",
+    "Panaji",
+    "Vijayawada"
+   ]
+  },
+  "2026-09-15": {
+   "name": "Samvatsari (Chaturthi Paksha)/Nuakhai/Ganesh Chaturthi (2nd Day)",
+   "ni": [
+    "Ahmedabad",
+    "Bhubaneswar",
+    "Panaji"
+   ]
+  },
+  "2026-09-18": {
+   "name": "Unitarian Anniversary Day",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-09-21": {
+   "name": "Janmotsav of Srimanta Sankardeva/Sree Narayana Guru Samadhi",
+   "ni": [
+    "Guwahati",
+    "Kochi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-09-22": {
+   "name": "Karma Puja",
+   "ni": [
+    "Ranchi"
+   ]
+  },
+  "2026-09-23": {
+   "name": "Birthday of Maharaja Hari Singh Ji",
+   "ni": [
+    "Jammu",
+    "Srinagar"
+   ]
+  },
+  "2026-09-25": {
+   "name": "Indrajatra",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-10-02": {
+   "name": "Mahatma Gandhi Jayanti",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-10-10": {
+   "name": "Mahalaya Amavasye",
+   "ni": [
+    "Bengaluru",
+    "Kolkata"
+   ]
+  },
+  "2026-10-17": {
+   "name": "Maha Saptami",
+   "ni": [
+    "Agartala"
+   ]
+  },
+  "2026-10-19": {
+   "name": "Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami",
+   "ni": [
+    "Agartala",
+    "Aizawl",
+    "Bhubaneswar",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Imphal",
+    "Itanagar",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Patna",
+    "Ranchi",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-10-20": {
+   "name": "Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Guwahati",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-10-21": {
+   "name": "Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Gangtok",
+    "Guwahati",
+    "Kochi",
+    "Kolkata",
+    "Shillong",
+    "Thiruvananthapuram"
+   ]
+  },
+  "2026-10-22": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-10-23": {
+   "name": "Durga Puja (Dasain)",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-10-26": {
+   "name": "Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday",
+   "ni": [
+    "Agartala",
+    "Bengaluru",
+    "Chandigarh",
+    "Jammu",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2026-10-29": {
+   "name": "Karva Chauth",
+   "ni": [
+    "Shimla"
+   ]
+  },
+  "2026-10-31": {
+   "name": "Sardar Vallabhbhai Patel's Birthday",
+   "ni": [
+    "Ahmedabad"
+   ]
+  },
+  "2026-11-02": {
+   "name": "Nongkrem Dance",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-11-05": {
+   "name": "Declaration of Local Holiday to Banks in NTR district, in connection with the conduct of the 2nd Ordinary Elections to MPTCs/ZPTCs, 2026",
+   "ni": [
+    "Vijayawada"
+   ]
+  },
+  "2026-11-09": {
+   "name": "Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day",
+   "ni": [
+    "Agartala",
+    "Bhopal",
+    "Chandigarh",
+    "Gangtok",
+    "Guwahati",
+    "Imphal",
+    "Jaipur",
+    "Kanpur",
+    "Lucknow",
+    "Raipur"
+   ]
+  },
+  "2026-11-10": {
+   "name": "Diwali (Bali Pratipada)/Deepawali (Govardhan Puja)/Laxmi Puja/Vikram Samvant New Year Day",
+   "ni": [
+    "Ahmedabad",
+    "Belapur",
+    "Bengaluru",
+    "Dehradun",
+    "Gangtok",
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
+  "2026-11-11": {
+   "name": "Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti",
+   "ni": [
+    "Gangtok",
+    "Imphal",
+    "Kanpur",
+    "Kolkata",
+    "Lucknow",
+    "Shimla"
+   ]
+  },
+  "2026-11-13": {
+   "name": "Wangala Festival",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-11-16": {
+   "name": "Chhath Puja/Surya Shashti Dala Chhath (Prath Arghya)",
+   "ni": [
+    "Patna",
+    "Ranchi"
+   ]
+  },
+  "2026-11-20": {
+   "name": "Igas-Bagwal",
+   "ni": [
+    "Dehradun"
+   ]
+  },
+  "2026-11-23": {
+   "name": "Seng Kut Snem",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-11-24": {
+   "name": "Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima",
+   "ni": [
+    "Aizawl",
+    "Belapur",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Dehradun",
+    "Hyderabad",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Raipur",
+    "Ranchi",
+    "Shimla",
+    "Srinagar"
+   ]
+  },
+  "2026-11-27": {
+   "name": "Kanakadasa Jayanthi",
+   "ni": [
+    "Bengaluru"
+   ]
+  },
+  "2026-12-01": {
+   "name": "Indigenous Faith Day/State Inauguration Day",
+   "ni": [
+    "Itanagar",
+    "Kohima"
+   ]
+  },
+  "2026-12-03": {
+   "name": "Feast of St. Francis Xavier",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2026-12-09": {
+   "name": "Losoong / Namsoong",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-12-10": {
+   "name": "Losoong / Namsoong",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-12-11": {
+   "name": "Losoong / Namsoong",
+   "ni": [
+    "Gangtok"
+   ]
+  },
+  "2026-12-12": {
+   "name": "Death Anniversary of Pa Togan Nengminja Sangma",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-12-18": {
+   "name": "Death Anniversary of U SoSo Tham",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-12-19": {
+   "name": "Goa Liberation Day",
+   "ni": [
+    "Panaji"
+   ]
+  },
+  "2026-12-24": {
+   "name": "Christmas Eve",
+   "ni": [
+    "Aizawl",
+    "Kohima",
+    "Shillong"
+   ]
+  },
+  "2026-12-25": {
+   "name": "Christmas",
+   "ni": [
+    "Agartala",
+    "Ahmedabad",
+    "Aizawl",
+    "Belapur",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Gangtok",
+    "Guwahati",
+    "Hyderabad",
+    "Imphal",
+    "Itanagar",
+    "Jaipur",
+    "Jammu",
+    "Kanpur",
+    "Kochi",
+    "Kohima",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Nagpur",
+    "New Delhi",
+    "Panaji",
+    "Patna",
+    "Raipur",
+    "Ranchi",
+    "Shillong",
+    "Shimla",
+    "Srinagar",
+    "Thiruvananthapuram",
+    "Vijayawada"
+   ]
+  },
+  "2026-12-26": {
+   "name": "Christmas",
+   "ni": [
+    "Kohima",
+    "Shillong"
+   ]
+  },
+  "2026-12-30": {
+   "name": "Death Anniversary of U Kiang Nangbah",
+   "ni": [
+    "Shillong"
+   ]
+  },
+  "2026-12-31": {
+   "name": "New Year's Eve",
+   "ni": [
+    "Aizawl"
+   ]
+  }
+ }
+}

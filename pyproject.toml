@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "india-bank-holidays"
+version = "1.0.0"
+description = "Indian bank holidays per RBI regional office (2nd/4th Saturdays, NI Act holidays) with bank working-day math. Offline, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Vijay Misal", email = "misalvijay153@gmail.com" }]
+keywords = ["india", "bank-holidays", "rbi", "holidays", "working-days", "business-days", "neft", "emi", "fintech", "payments"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/dev-tools-In/india-bank-holidays-python"
+Issues = "https://github.com/dev-tools-In/india-bank-holidays-python/issues"
+Changelog = "https://github.com/dev-tools-In/india-bank-holidays-python/blob/main/CHANGELOG.md"
+
+[project.scripts]
+india-bank-holidays = "india_bank_holidays.cli:run"
+
+[dependency-groups]
+dev = ["pytest>=8", "mypy>=1.13", "ruff>=0.8"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/scripts", "/README.md", "/CHANGELOG.md", "/LICENSE"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/india_bank_holidays"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
