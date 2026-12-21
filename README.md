@@ -100,3 +100,10 @@ The same data and API are on npm as
 ## License
 
 MIT
+
+## Support
+
+If this package saves you time, you can support its development:
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/vjymisal0)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vjymisal0)

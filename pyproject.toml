@@ -27,6 +27,8 @@ classifiers = [
 Homepage = "https://github.com/dev-tools-In/india-bank-holidays-python"
 Issues = "https://github.com/dev-tools-In/india-bank-holidays-python/issues"
 Changelog = "https://github.com/dev-tools-In/india-bank-holidays-python/blob/main/CHANGELOG.md"
+Funding = "https://github.com/sponsors/vjymisal0"
+"Buy Me a Coffee" = "https://buymeacoffee.com/vjymisal0"
 
 [project.scripts]
 india-bank-holidays = "india_bank_holidays.cli:run"
