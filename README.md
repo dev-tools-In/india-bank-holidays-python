@@ -70,8 +70,8 @@ which joins the festivals of different states when they fall on the same day.
 
 ## Data coverage
 
-2020 to 2027. **2027 is partial:** RBI had not listed holidays for Mumbai, Belapur, Nagpur, Bhopal,
-Chandigarh, Jammu and Srinagar when the data was fetched, so 2027 lookups there raise
+2020 to 2027. **2027 is partial:** RBI had not listed holidays for Belapur, Bhopal, Chandigarh
+and Srinagar when the data was fetched, so 2027 lookups there raise
 `BankHolidayDataError`. Upgrade the package to get newer data.
 
 Punjab, Haryana, Puducherry, Ladakh, Lakshadweep, the Andaman and Nicobar Islands, and Dadra and Nagar Haveli

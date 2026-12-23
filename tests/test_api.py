@@ -4,6 +4,7 @@ import pytest
 
 from india_bank_holidays import (
     AVAILABLE_YEARS,
+    REGIONS,
     BankHoliday,
     BankHolidayDataError,
     RegionError,
@@ -17,7 +18,7 @@ from india_bank_holidays import (
     previous_bank_working_day,
 )
 
-PENDING_2027 = ["Mumbai", "Belapur", "Nagpur", "Bhopal", "Chandigarh", "Jammu", "Srinagar"]
+PENDING_2027 = ["Belapur", "Bhopal", "Chandigarh", "Srinagar"]
 
 
 def test_available_years():
@@ -126,7 +127,12 @@ def test_2027_offices_not_yet_published_raise(office):
         is_bank_holiday("2027-01-26", office)
 
 
+def test_2026_12_23_is_a_holiday_in_two_offices():
+    assert [r for r in REGIONS if is_bank_holiday("2026-12-23", r)] == ["Chandigarh", "Kohima"]
+
+
 def test_2027_published_offices():
-    assert is_bank_holiday("2027-01-26", "Kolkata")
+    for office in ("Kolkata", "Mumbai", "Nagpur", "Jammu"):
+        assert is_bank_holiday("2027-01-26", office)
     assert next_bank_working_day("2026-12-31", "Kolkata") == date(2027, 1, 2)
     assert next_bank_working_day("2026-12-31", "New Delhi") == date(2027, 1, 1)
