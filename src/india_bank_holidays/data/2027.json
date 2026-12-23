@@ -13,11 +13,14 @@
   "Imphal",
   "Itanagar",
   "Jaipur",
+  "Jammu",
   "Kanpur",
   "Kochi",
   "Kohima",
   "Kolkata",
   "Lucknow",
+  "Mumbai",
+  "Nagpur",
   "New Delhi",
   "Panaji",
   "Patna",
@@ -131,11 +134,14 @@
     "Imphal",
     "Itanagar",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kohima",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -161,6 +167,13 @@
     "Imphal"
    ]
   },
+  "2027-02-19": {
+   "name": "Chhatrapati Shivaji Maharaj Jayanti",
+   "ni": [
+    "Mumbai",
+    "Nagpur"
+   ]
+  },
   "2027-02-20": {
    "name": "State Day/Statehood Day/Sant Ravidas Jayanti",
    "ni": [
@@ -172,13 +185,14 @@
    ]
   },
   "2027-03-05": {
-   "name": "Chapchar Kut",
+   "name": "Chapchar Kut/Jumat-ul-Vida",
    "ni": [
-    "Aizawl"
+    "Aizawl",
+    "Jammu"
    ]
   },
   "2027-03-06": {
-   "name": "Maha Shivratri (Maha vad-13)",
+   "name": "Maha Shivratri (Maha vad-13)/Shab-I-Qadr",
    "ni": [
     "Ahmedabad",
     "Bengaluru",
@@ -186,9 +200,12 @@
     "Dehradun",
     "Hyderabad",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "Raipur",
     "Ranchi",
     "Shimla",
@@ -212,11 +229,14 @@
     "Imphal",
     "Itanagar",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kohima",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -229,7 +249,7 @@
    ]
   },
   "2027-03-22": {
-   "name": "Holi/Bihar Diwas/Holika Dahan/Dol Jatra",
+   "name": "Holi (Second Day)/Bihar Diwas/Holika Dahan/Dol Jatra",
    "ni": [
     "Dehradun",
     "Gangtok",
@@ -238,6 +258,8 @@
     "Kanpur",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "Panaji",
     "Patna",
     "Raipur",
@@ -255,6 +277,7 @@
     "Imphal",
     "Itanagar",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Lucknow",
     "New Delhi",
@@ -295,6 +318,8 @@
     "Kohima",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -307,7 +332,7 @@
    ]
   },
   "2027-04-01": {
-   "name": "Yearly Closing of Banks Account",
+   "name": "To enable to Banks to close their yearly accounts",
    "close": [
     "Agartala",
     "Ahmedabad",
@@ -321,10 +346,13 @@
     "Imphal",
     "Itanagar",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -339,12 +367,15 @@
    ]
   },
   "2027-04-07": {
-   "name": "Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day",
+   "name": "Gudi Padwa/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day/1st Navratra",
    "ni": [
     "Bengaluru",
     "Chennai",
     "Hyderabad",
     "Imphal",
+    "Jammu",
+    "Mumbai",
+    "Nagpur",
     "Panaji",
     "Vijayawada"
    ]
@@ -356,7 +387,7 @@
    ]
   },
   "2027-04-14": {
-   "name": "Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu",
+   "name": "Dr. Babasaheb Ambedkar Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu/Baisakhi",
    "ni": [
     "Agartala",
     "Ahmedabad",
@@ -369,10 +400,13 @@
     "Hyderabad",
     "Imphal",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "Panaji",
     "Patna",
     "Ranchi",
@@ -381,7 +415,7 @@
    ]
   },
   "2027-04-15": {
-   "name": "Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu",
+   "name": "Shree Ram Navami (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu",
    "ni": [
     "Agartala",
     "Ahmedabad",
@@ -397,6 +431,8 @@
     "Kochi",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "Patna",
     "Ranchi",
     "Shimla",
@@ -419,6 +455,8 @@
     "Kanpur",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Patna",
     "Raipur",
@@ -432,7 +470,7 @@
    ]
   },
   "2027-05-01": {
-   "name": "May Day (Labour Day)",
+   "name": "Maharashtra Day/May Day (Labour Day)",
    "ni": [
     "Bengaluru",
     "Chennai",
@@ -441,6 +479,8 @@
     "Imphal",
     "Kochi",
     "Kolkata",
+    "Mumbai",
+    "Nagpur",
     "Panaji",
     "Patna",
     "Thiruvananthapuram"
@@ -465,11 +505,14 @@
     "Hyderabad",
     "Imphal",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kohima",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -481,6 +524,12 @@
     "Vijayawada"
    ]
   },
+  "2027-05-18": {
+   "name": "Eid-ul-Azha",
+   "ni": [
+    "Jammu"
+   ]
+  },
   "2027-05-20": {
    "name": "Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu",
    "ni": [
@@ -488,9 +537,12 @@
     "Aizawl",
     "Dehradun",
     "Itanagar",
+    "Jammu",
     "Kanpur",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Patna",
     "Raipur",
@@ -520,9 +572,12 @@
     "Ahmedabad",
     "Bengaluru",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Patna",
     "Raipur",
@@ -544,10 +599,11 @@
    ]
   },
   "2027-07-05": {
-   "name": "Kang (Rathajatra)/Ratha Yatra",
+   "name": "Kang (Rathajatra)/Ratha Yatra/Guru Hargobind Ji’s Birthday",
    "ni": [
     "Bhubaneswar",
-    "Imphal"
+    "Imphal",
+    "Jammu"
    ]
   },
   "2027-07-06": {
@@ -618,6 +674,12 @@
     "Agartala"
    ]
   },
+  "2027-08-20": {
+   "name": "Friday following Eid-i-Milad-ul-Nabi",
+   "ni": [
+    "Jammu"
+   ]
+  },
   "2027-08-24": {
    "name": "Janmashtami/Sreekrishna Jayanthi",
    "ni": [
@@ -637,6 +699,7 @@
     "Chennai",
     "Gangtok",
     "Jaipur",
+    "Jammu",
     "Kolkata",
     "Patna",
     "Raipur",
@@ -672,6 +735,8 @@
     "Bhubaneswar",
     "Chennai",
     "Hyderabad",
+    "Mumbai",
+    "Nagpur",
     "Panaji",
     "Vijayawada"
    ]
@@ -699,6 +764,12 @@
     "Thiruvananthapuram"
    ]
   },
+  "2027-09-23": {
+   "name": "Birthday of Maharaja Hari Singh Ji",
+   "ni": [
+    "Jammu"
+   ]
+  },
   "2027-09-29": {
    "name": "Mahalaya Amavasye",
    "ni": [
@@ -713,7 +784,7 @@
    ]
   },
   "2027-10-02": {
-   "name": "Mahatma Gandhi’s Jayanti",
+   "name": "Mahatma Gandhi Jayanti",
    "ni": [
     "Agartala",
     "Ahmedabad",
@@ -728,11 +799,14 @@
     "Imphal",
     "Itanagar",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kohima",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -793,11 +867,14 @@
     "Dehradun",
     "Guwahati",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kohima",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -836,6 +913,12 @@
     "Shimla"
    ]
   },
+  "2027-10-26": {
+   "name": "Accession Day",
+   "ni": [
+    "Jammu"
+   ]
+  },
   "2027-10-28": {
    "name": "Deepavali/Naraka Chaturdashi/Kali Puja & Diwali",
    "ni": [
@@ -848,7 +931,7 @@
    ]
   },
   "2027-10-29": {
-   "name": "Diwali/Dussehra (Deepavali)/Laxmi Puja",
+   "name": "Diwali Amavasya (Lakshmi Pujan)/Dussehra (Deepavali)",
    "ni": [
     "Agartala",
     "Ahmedabad",
@@ -860,9 +943,12 @@
     "Imphal",
     "Itanagar",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kohima",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",
@@ -874,7 +960,7 @@
    ]
   },
   "2027-10-30": {
-   "name": "Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja",
+   "name": "Diwali (Balipratipada)/Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja",
    "ni": [
     "Ahmedabad",
     "Bengaluru",
@@ -882,7 +968,9 @@
     "Gangtok",
     "Jaipur",
     "Kanpur",
-    "Lucknow"
+    "Lucknow",
+    "Mumbai",
+    "Nagpur"
    ]
   },
   "2027-11-01": {
@@ -974,11 +1062,14 @@
     "Imphal",
     "Itanagar",
     "Jaipur",
+    "Jammu",
     "Kanpur",
     "Kochi",
     "Kohima",
     "Kolkata",
     "Lucknow",
+    "Mumbai",
+    "Nagpur",
     "New Delhi",
     "Panaji",
     "Patna",

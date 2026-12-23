@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "india-bank-holidays"
-version = "1.0.0"
+version = "1.0.1"
 description = "Indian bank holidays per RBI regional office (2nd/4th Saturdays, NI Act holidays) with bank working-day math. Offline, zero dependencies."
 readme = "README.md"
 requires-python = ">=3.10"

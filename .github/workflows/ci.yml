@@ -51,7 +51,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
-      - run: npm install --prefix "$RUNNER_TEMP/npm" india-bank-holidays@1.1.0
+      - run: npm install --prefix "$RUNNER_TEMP/npm" india-bank-holidays@1.1.2
       - run: pip install . pytest
       - run: pytest tests/test_npm_parity.py
         env:
