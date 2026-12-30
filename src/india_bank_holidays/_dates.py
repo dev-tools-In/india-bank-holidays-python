@@ -16,7 +16,10 @@ _ISO = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
 def to_date(value: DateInput) -> date:
     """Normalise a date input. Aware datetimes become their calendar date in India."""
     if isinstance(value, datetime):
-        return value.astimezone(IST).date() if value.tzinfo else value.date()
+        try:
+            return value.astimezone(IST).date() if value.tzinfo else value.date()
+        except OverflowError:
+            raise ValueError(f"Date out of range in India's time zone: {value!r}") from None
     if isinstance(value, date):
         return value
     if not isinstance(value, str):

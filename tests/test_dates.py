@@ -64,3 +64,8 @@ def test_bad_strings_raise_value_error(bad):
 def test_wrong_types_raise_type_error(bad):
     with pytest.raises(TypeError):
         to_date(bad)
+
+
+def test_aware_datetime_past_the_last_date_raises_value_error():
+    with pytest.raises(ValueError, match="out of range"):
+        to_date(datetime.max.replace(tzinfo=timezone.utc))

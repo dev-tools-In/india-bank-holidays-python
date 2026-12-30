@@ -66,13 +66,16 @@ which joins the festivals of different states when they fall on the same day.
 - `BankHolidayDataError` (a `LookupError`, with `.year`): no data for that year, or for that office in that year.
 - `RegionError` (a `ValueError`, with `.suggestions`): unknown region, or a state with more than one office
   such as Jammu and Kashmir.
-- `ValueError` for an impossible or malformed date string, `TypeError` for a wrong type.
+- `ValueError` for an impossible or malformed date string or a month outside 1 to 12, `TypeError` for a wrong type.
 
 ## Data coverage
 
 2020 to 2027. **2027 is partial:** RBI had not listed holidays for Belapur, Bhopal, Chandigarh
 and Srinagar when the data was fetched, so 2027 lookups there raise
 `BankHolidayDataError`. Upgrade the package to get newer data.
+
+RBI's matrix has no holidays for Itanagar, Kohima and Vijayawada in 2020 to 2022. Lookups for those offices and
+years raise `BankHolidayDataError` too.
 
 Punjab, Haryana, Puducherry, Ladakh, Lakshadweep, the Andaman and Nicobar Islands, and Dadra and Nagar Haveli
 and Daman and Diu have no RBI office in the matrix. They are not mapped, because a neighbouring office's list

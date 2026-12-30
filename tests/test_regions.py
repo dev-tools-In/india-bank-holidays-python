@@ -1,3 +1,5 @@
+import time
+
 import pytest
 
 from india_bank_holidays import REGIONS, RegionError, resolve_region
@@ -52,3 +54,17 @@ def test_places_without_an_office_are_rejected(name):
 def test_non_string():
     with pytest.raises(TypeError):
         resolve_region(None)
+
+
+@pytest.mark.parametrize("name", ["", "XX", "PB", "Pune", "Punjab"])
+def test_no_suggestion_for_an_unrelated_name(name):
+    with pytest.raises(RegionError) as e:
+        resolve_region(name)
+    assert e.value.suggestions == []
+
+
+def test_very_long_name_is_rejected_quickly():
+    start = time.perf_counter()
+    with pytest.raises(RegionError):
+        resolve_region("x" * 100_000)
+    assert time.perf_counter() - start < 1

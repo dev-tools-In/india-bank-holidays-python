@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from datetime import timedelta
 from typing import Literal
 
-from ._data import year_data
+from ._data import no_year_data, year_data
 from ._dates import DateInput, to_date, weekend_type
 from ._regions import resolve_region
 
@@ -46,7 +46,10 @@ def _lookup(d: dt.date, region: str) -> BankHoliday | None:
 
 def _step(d: dt.date, region: str, step: timedelta) -> dt.date:
     # Ends at the latest where the data does: _lookup raises for a year without data.
-    d += step
+    try:
+        d += step
+    except OverflowError:  # the first or last date Python knows
+        raise no_year_data(d.year) from None
     while _lookup(d, region):
         d += step
     return d

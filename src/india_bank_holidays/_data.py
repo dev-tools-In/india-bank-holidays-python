@@ -39,22 +39,26 @@ class YearData(NamedTuple):
 @cache
 def _load(year: int) -> YearData:
     raw = json.loads((_DATA / f"{year}.json").read_text(encoding="utf-8"))
-    return YearData(
-        frozenset(raw["regions"]),
-        {
-            day: Holiday(h["name"], frozenset(h.get("ni", ())), frozenset(h.get("close", ())))
-            for day, h in raw["holidays"].items()
-        },
+    holidays = {
+        day: Holiday(h["name"], frozenset(h.get("ni", ())), frozenset(h.get("close", ())))
+        for day, h in raw["holidays"].items()
+    }
+    # RBI's matrix is empty for some offices in some years. That is missing data, not a year without holidays.
+    listed = frozenset[str]().union(*(h.ni_act | h.closing for h in holidays.values()))
+    return YearData(listed.intersection(raw["regions"]), holidays)
+
+
+def no_year_data(year: int) -> BankHolidayDataError:
+    return BankHolidayDataError(
+        f"No RBI bank holiday data for {year} (available: {AVAILABLE_YEARS[0]}-{AVAILABLE_YEARS[-1]}). "
+        "Upgrade india-bank-holidays, or check https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx",
+        year,
     )
 
 
 def year_data(year: int, region: str) -> YearData:
     if year not in AVAILABLE_YEARS:
-        raise BankHolidayDataError(
-            f"No RBI bank holiday data for {year} (available: {AVAILABLE_YEARS[0]}-{AVAILABLE_YEARS[-1]}). "
-            "Upgrade india-bank-holidays, or check https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx",
-            year,
-        )
+        raise no_year_data(year)
     data = _load(year)
     if region not in data.regions:
         raise BankHolidayDataError(f"No {year} RBI holiday list for {region} in this version", year)

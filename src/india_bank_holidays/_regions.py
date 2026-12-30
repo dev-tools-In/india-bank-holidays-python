@@ -128,11 +128,12 @@ def _distance(a: str, b: str) -> int:
 
 
 def _suggest(key: str) -> list[str]:
-    scored = sorted(
-        ((_distance(key, name), office) for name, office in _LOOKUP.items() if len(name) > 2),
-        key=lambda pair: pair[0],
-    )
-    return list(dict.fromkeys(office for d, office in scored if d <= 3))[:3]
+    # About one typo per three letters, so short names do not match unrelated offices.
+    limit = min(3, len(key) // 3)
+    # The distance is at least the difference in length, so very long names are never compared.
+    names = [n for n in _LOOKUP if len(n) > 2 and abs(len(n) - len(key)) <= limit]
+    scored = sorted(((_distance(key, n), _LOOKUP[n]) for n in names), key=lambda pair: pair[0])
+    return list(dict.fromkeys(office for d, office in scored if d <= limit))[:3]
 
 
 def resolve_region(name: str) -> str:

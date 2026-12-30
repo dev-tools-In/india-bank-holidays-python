@@ -86,3 +86,9 @@ def test_module_entry_point():
         [sys.executable, "-m", "india_bank_holidays", "--version"], capture_output=True, text=True
     )
     assert r.stdout.strip() == __version__
+
+
+def test_last_date_python_knows_is_a_clear_error(cli):
+    code, out, err = cli("next", "9999-12-31", "--region", "Mumbai")
+    assert (code, out) == (1, "")
+    assert "No RBI bank holiday data for 9999" in err

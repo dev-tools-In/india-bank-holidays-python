@@ -136,3 +136,30 @@ def test_2027_published_offices():
         assert is_bank_holiday("2027-01-26", office)
     assert next_bank_working_day("2026-12-31", "Kolkata") == date(2027, 1, 2)
     assert next_bank_working_day("2026-12-31", "New Delhi") == date(2027, 1, 1)
+
+
+@pytest.mark.parametrize("year", [2020, 2021, 2022])
+@pytest.mark.parametrize("office", ["Itanagar", "Kohima", "Vijayawada"])
+def test_office_without_any_listed_holiday_raises(year, office):
+    # RBI's matrix is empty for them in these years, so "open" on 26 January would be wrong.
+    for call in (
+        lambda: is_bank_holiday(f"{year}-01-26", office),
+        lambda: list_bank_holidays(year, office),
+    ):
+        with pytest.raises(BankHolidayDataError, match=office) as e:
+            call()
+        assert e.value.year == year
+    assert is_bank_holiday("2023-01-26", office)
+
+
+@pytest.mark.parametrize(
+    "call",
+    [
+        lambda: next_bank_working_day(date.max, "Mumbai"),
+        lambda: add_bank_working_days("9999-12-31", 1, "Mumbai"),
+        lambda: previous_bank_working_day(date.min, "Mumbai"),
+    ],
+)
+def test_first_and_last_date_python_knows_raise_data_error(call):
+    with pytest.raises(BankHolidayDataError):
+        call()
