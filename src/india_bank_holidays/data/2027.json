@@ -3,8 +3,11 @@
   "Agartala",
   "Ahmedabad",
   "Aizawl",
+  "Belapur",
   "Bengaluru",
+  "Bhopal",
   "Bhubaneswar",
+  "Chandigarh",
   "Chennai",
   "Dehradun",
   "Gangtok",
@@ -28,6 +31,7 @@
   "Ranchi",
   "Shillong",
   "Shimla",
+  "Srinagar",
   "Thiruvananthapuram",
   "Vijayawada"
  ],
@@ -76,9 +80,10 @@
    ]
   },
   "2027-01-15": {
-   "name": "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu",
+   "name": "Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu/Birthday of Sri Guru Gobind Singh Ji",
    "ni": [
     "Bengaluru",
+    "Chandigarh",
     "Chennai",
     "Gangtok",
     "Guwahati",
@@ -124,8 +129,11 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Chennai",
     "Dehradun",
     "Gangtok",
@@ -149,6 +157,7 @@
     "Ranchi",
     "Shillong",
     "Shimla",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
@@ -170,6 +179,7 @@
   "2027-02-19": {
    "name": "Chhatrapati Shivaji Maharaj Jayanti",
    "ni": [
+    "Belapur",
     "Mumbai",
     "Nagpur"
    ]
@@ -188,14 +198,17 @@
    "name": "Chapchar Kut/Jumat-ul-Vida",
    "ni": [
     "Aizawl",
-    "Jammu"
+    "Jammu",
+    "Srinagar"
    ]
   },
   "2027-03-06": {
    "name": "Maha Shivratri (Maha vad-13)/Shab-I-Qadr",
    "ni": [
     "Ahmedabad",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Bhubaneswar",
     "Dehradun",
     "Hyderabad",
@@ -209,6 +222,7 @@
     "Raipur",
     "Ranchi",
     "Shimla",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
@@ -219,8 +233,11 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Chennai",
     "Dehradun",
     "Gangtok",
@@ -244,13 +261,15 @@
     "Ranchi",
     "Shillong",
     "Shimla",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
   },
   "2027-03-22": {
-   "name": "Holi (Second Day)/Bihar Diwas/Holika Dahan/Dol Jatra",
+   "name": "Holi/Holi (Second Day)/Bihar Diwas/Holika Dahan/Dol Jatra",
    "ni": [
+    "Belapur",
     "Dehradun",
     "Gangtok",
     "Guwahati",
@@ -273,7 +292,9 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Imphal",
     "Itanagar",
     "Jaipur",
@@ -305,7 +326,9 @@
    "ni": [
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Bhubaneswar",
     "Chennai",
     "Dehradun",
@@ -337,8 +360,11 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Chennai",
     "Dehradun",
     "Guwahati",
@@ -356,6 +382,7 @@
     "New Delhi",
     "Panaji",
     "Patna",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
@@ -369,6 +396,7 @@
   "2027-04-07": {
    "name": "Gudi Padwa/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day/1st Navratra",
    "ni": [
+    "Belapur",
     "Bengaluru",
     "Chennai",
     "Hyderabad",
@@ -377,6 +405,7 @@
     "Mumbai",
     "Nagpur",
     "Panaji",
+    "Srinagar",
     "Vijayawada"
    ]
   },
@@ -391,6 +420,7 @@
    "ni": [
     "Agartala",
     "Ahmedabad",
+    "Belapur",
     "Bengaluru",
     "Bhubaneswar",
     "Chennai",
@@ -410,6 +440,7 @@
     "Panaji",
     "Patna",
     "Ranchi",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
@@ -420,7 +451,10 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Dehradun",
     "Gangtok",
     "Guwahati",
@@ -450,6 +484,9 @@
    "name": "Mahavir Janma Kalyanak/Mahavir Jayanti",
    "ni": [
     "Ahmedabad",
+    "Belapur",
+    "Bhopal",
+    "Chandigarh",
     "Chennai",
     "Jaipur",
     "Kanpur",
@@ -472,6 +509,7 @@
   "2027-05-01": {
    "name": "Maharashtra Day/May Day (Labour Day)",
    "ni": [
+    "Belapur",
     "Bengaluru",
     "Chennai",
     "Guwahati",
@@ -498,7 +536,10 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
+    "Chandigarh",
     "Chennai",
     "Dehradun",
     "Guwahati",
@@ -520,6 +561,7 @@
     "Ranchi",
     "Shillong",
     "Shimla",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
@@ -527,7 +569,8 @@
   "2027-05-18": {
    "name": "Eid-ul-Azha",
    "ni": [
-    "Jammu"
+    "Jammu",
+    "Srinagar"
    ]
   },
   "2027-05-20": {
@@ -535,6 +578,8 @@
    "ni": [
     "Agartala",
     "Aizawl",
+    "Belapur",
+    "Bhopal",
     "Dehradun",
     "Itanagar",
     "Jammu",
@@ -547,7 +592,8 @@
     "Patna",
     "Raipur",
     "Ranchi",
-    "Shimla"
+    "Shimla",
+    "Srinagar"
    ]
   },
   "2027-05-26": {
@@ -570,7 +616,9 @@
    "ni": [
     "Agartala",
     "Ahmedabad",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Jaipur",
     "Jammu",
     "Kanpur",
@@ -582,6 +630,7 @@
     "Patna",
     "Raipur",
     "Ranchi",
+    "Srinagar",
     "Vijayawada"
    ]
   },
@@ -603,7 +652,8 @@
    "ni": [
     "Bhubaneswar",
     "Imphal",
-    "Jammu"
+    "Jammu",
+    "Srinagar"
    ]
   },
   "2027-07-06": {
@@ -661,6 +711,7 @@
    "name": "Raksha Bandhan/Jhulana Purnima",
    "ni": [
     "Ahmedabad",
+    "Bhopal",
     "Bhubaneswar",
     "Dehradun",
     "Jaipur",
@@ -677,7 +728,8 @@
   "2027-08-20": {
    "name": "Friday following Eid-i-Milad-ul-Nabi",
    "ni": [
-    "Jammu"
+    "Jammu",
+    "Srinagar"
    ]
   },
   "2027-08-24": {
@@ -696,6 +748,8 @@
    "name": "Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi",
    "ni": [
     "Ahmedabad",
+    "Bhopal",
+    "Chandigarh",
     "Chennai",
     "Gangtok",
     "Jaipur",
@@ -705,7 +759,8 @@
     "Raipur",
     "Ranchi",
     "Shillong",
-    "Shimla"
+    "Shimla",
+    "Srinagar"
    ]
   },
   "2027-08-26": {
@@ -728,9 +783,10 @@
    ]
   },
   "2027-09-04": {
-   "name": "Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata",
+   "name": "Ganesh Chaturthi (1st Day)/Ganesh Puja/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata",
    "ni": [
     "Ahmedabad",
+    "Belapur",
     "Bengaluru",
     "Bhubaneswar",
     "Chennai",
@@ -767,7 +823,8 @@
   "2027-09-23": {
    "name": "Birthday of Maharaja Hari Singh Ji",
    "ni": [
-    "Jammu"
+    "Jammu",
+    "Srinagar"
    ]
   },
   "2027-09-29": {
@@ -789,8 +846,11 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Chennai",
     "Dehradun",
     "Gangtok",
@@ -814,6 +874,7 @@
     "Ranchi",
     "Shillong",
     "Shimla",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
@@ -862,7 +923,10 @@
    "ni": [
     "Agartala",
     "Ahmedabad",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
+    "Chandigarh",
     "Chennai",
     "Dehradun",
     "Guwahati",
@@ -880,6 +944,7 @@
     "Patna",
     "Ranchi",
     "Shillong",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]
@@ -902,6 +967,7 @@
     "Agartala",
     "Bengaluru",
     "Bhubaneswar",
+    "Chandigarh",
     "Kolkata",
     "Shimla"
    ]
@@ -916,7 +982,8 @@
   "2027-10-26": {
    "name": "Accession Day",
    "ni": [
-    "Jammu"
+    "Jammu",
+    "Srinagar"
    ]
   },
   "2027-10-28": {
@@ -936,7 +1003,10 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Dehradun",
     "Gangtok",
     "Hyderabad",
@@ -956,6 +1026,7 @@
     "Ranchi",
     "Shillong",
     "Shimla",
+    "Srinagar",
     "Vijayawada"
    ]
   },
@@ -963,7 +1034,9 @@
    "name": "Diwali (Balipratipada)/Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja",
    "ni": [
     "Ahmedabad",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Dehradun",
     "Gangtok",
     "Jaipur",
@@ -1052,8 +1125,11 @@
     "Agartala",
     "Ahmedabad",
     "Aizawl",
+    "Belapur",
     "Bengaluru",
+    "Bhopal",
     "Bhubaneswar",
+    "Chandigarh",
     "Chennai",
     "Dehradun",
     "Gangtok",
@@ -1077,6 +1153,7 @@
     "Ranchi",
     "Shillong",
     "Shimla",
+    "Srinagar",
     "Thiruvananthapuram",
     "Vijayawada"
    ]

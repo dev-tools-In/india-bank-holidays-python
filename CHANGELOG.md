@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- Added 2027 bank holidays for Belapur, Bhopal, Chandigarh and Srinagar. 2027 now covers all 34 RBI offices.
+- Updated 2027 holiday names to match RBI's current list.
+
 ## 1.1.0
 
 This version raises an error in one case that used to give a wrong answer.

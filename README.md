@@ -70,9 +70,7 @@ which joins the festivals of different states when they fall on the same day.
 
 ## Data coverage
 
-2020 to 2027. **2027 is partial:** RBI had not listed holidays for Belapur, Bhopal, Chandigarh
-and Srinagar when the data was fetched, so 2027 lookups there raise
-`BankHolidayDataError`. Upgrade the package to get newer data.
+2020 to 2027. RBI changes its lists during the year, so upgrade the package to get newer data.
 
 RBI's matrix has no holidays for Itanagar, Kohima and Vijayawada in 2020 to 2022. Lookups for those offices and
 years raise `BankHolidayDataError` too.
