@@ -39,13 +39,13 @@ def test_date_without_region(cli):
 
 
 def test_date_without_region_reports_offices_with_no_data(cli):
-    code, out, _ = cli("2027-01-01", "--json")
+    code, out, _ = cli("2021-01-01", "--json")
     data = json.loads(out)
     assert code == 0
-    assert sorted(data["no_data"]) == ["Belapur", "Bhopal", "Chandigarh", "Srinagar"]
-    text = cli("2027-01-03")[1]
+    assert sorted(data["no_data"]) == ["Itanagar", "Kohima", "Vijayawada"]
+    text = cli("2021-01-03")[1]
     assert "everywhere" not in text
-    assert "No 2027 data yet for: Belapur" in text
+    assert "No 2021 data yet for: Itanagar" in text
 
 
 def test_date_without_region_fails_when_year_is_missing(cli):

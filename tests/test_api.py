@@ -18,8 +18,6 @@ from india_bank_holidays import (
     previous_bank_working_day,
 )
 
-PENDING_2027 = ["Belapur", "Bhopal", "Chandigarh", "Srinagar"]
-
 
 def test_available_years():
     assert AVAILABLE_YEARS == (2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027)
@@ -121,18 +119,12 @@ def test_missing_year_raises():
     assert e.value.year == 2028
 
 
-@pytest.mark.parametrize("office", PENDING_2027)
-def test_2027_offices_not_yet_published_raise(office):
-    with pytest.raises(BankHolidayDataError, match=office):
-        is_bank_holiday("2027-01-26", office)
-
-
 def test_2026_12_23_is_a_holiday_in_two_offices():
     assert [r for r in REGIONS if is_bank_holiday("2026-12-23", r)] == ["Chandigarh", "Kohima"]
 
 
-def test_2027_published_offices():
-    for office in ("Kolkata", "Mumbai", "Nagpur", "Jammu"):
+def test_2027_covers_every_office():
+    for office in REGIONS:
         assert is_bank_holiday("2027-01-26", office)
     assert next_bank_working_day("2026-12-31", "Kolkata") == date(2027, 1, 2)
     assert next_bank_working_day("2026-12-31", "New Delhi") == date(2027, 1, 1)
